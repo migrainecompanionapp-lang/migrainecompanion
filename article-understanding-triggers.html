@@ -24,6 +24,7 @@
     <meta property="article:section" content="Tips">
     
     <style>
+        img { height: auto; }
         /* ============================================================
            MIGRAINE COMPANION — PREMIUM ARTICLE DESIGN SYSTEM v2.0
            
@@ -205,6 +206,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Understanding Your Triggers: What Your Patterns Are Really Telling You",
+            "item": "https://mi-companion.com/article-understanding-triggers.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="tips">
     <header>
@@ -216,7 +243,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/article-triggers.webp" alt="Abstract visualization of migraine triggers and patterns">
+            <img src="images/article-triggers.webp" alt="Abstract visualization of migraine triggers and patterns" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Tips</span>
                 <h1>Understanding Your Triggers: What Your Patterns Are Really Telling You</h1>
@@ -430,7 +457,7 @@
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
                         <div class="author-avatar">
-                            <img src="images/rustam.webp" alt="Rustam Iuldashov">
+                            <img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async">
                         </div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>

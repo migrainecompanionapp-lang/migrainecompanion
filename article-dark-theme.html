@@ -55,6 +55,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -239,6 +240,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Designed for the Dark: Mi's Features for When Light Is the Enemy",
+            "item": "https://mi-companion.com/article-dark-theme.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -251,7 +278,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/dark_theme_hero.webp" alt="Atmospheric illustration of a person lying in a darkened bedroom during a migraine attack, one arm covering their eyes. On the nightstand, a smartphone with a dark screen emits a gentle green glow — the only light source that does not hurt. A glass of water and a pill rest nearby.">
+        <img src="images/dark_theme_hero.webp" alt="Atmospheric illustration of a person lying in a darkened bedroom during a migraine attack, one arm covering their eyes. On the nightstand, a smartphone with a dark screen emits a gentle green glow — the only light source that does not hurt. A glass of water and a pill rest nearby." width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">App Guide</span>
             <h1>Designed for the Dark: Mi&rsquo;s Features for When Light Is the Enemy</h1>
@@ -348,7 +375,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/dark_theme_comparison.webp" alt="Scientific atmospheric illustration comparing two smartphones side by side. The left phone shows a bright white-mode interface with a harsh blue halo and a pain activation signal reaching a stylized thalamus. The right phone shows Mi's dark interface — near-black background with a soft green glow — and the same thalamus pathway without activation. Wavelength curves and eye icons in the center show the neurological difference between the two screens." loading="lazy">
+                <img src="images/dark_theme_comparison.webp" alt="Scientific atmospheric illustration comparing two smartphones side by side. The left phone shows a bright white-mode interface with a harsh blue halo and a pain activation signal reaching a stylized thalamus. The right phone shows Mi's dark interface — near-black background with a soft green glow — and the same thalamus pathway without activation. Wavelength curves and eye icons in the center show the neurological difference between the two screens." width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>Left: a standard white-mode screen activates the thalamic pain pathway via blue-range wavelengths. Right: Mi&rsquo;s near-black interface with desaturated green accents &mdash; the same pathway receives the signal without amplification.&nbsp;<sup>[3][4][5]</sup></figcaption>
             </figure>
 
@@ -462,7 +489,7 @@
 
             <div id="about-author" class="article-footer">
                 <div class="author-card">
-                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. The dark theme was not a design trend &mdash; it was a necessity built from 30 years of reaching for a phone in a dark room and wincing.</p>

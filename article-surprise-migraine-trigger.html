@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -223,6 +224,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Surprise Is a Migraine Trigger: The Cost of an Unpredictable Day",
+            "item": "https://mi-companion.com/article-surprise-migraine-trigger.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="triggers">
     <header>
@@ -233,7 +260,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/surprise_two_halves_day.webp" alt="Atmospheric illustration of one person's day split into two halves: on the left a calm, warm, ordered morning at a table by a window; on the right the same person walking through a cooler, turbulent, crowded day — the contrast between a predictable day and a surprising one">
+            <img src="images/surprise_two_halves_day.webp" alt="Atmospheric illustration of one person's day split into two halves: on the left a calm, warm, ordered morning at a table by a window; on the right the same person walking through a cooler, turbulent, crowded day — the contrast between a predictable day and a surprising one" width="1600" height="900" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Triggers</span>
                 <h1>Surprise Is a Migraine Trigger: The Hidden Cost of an Unpredictable Day</h1>
@@ -300,7 +327,7 @@
 
                 <!-- INLINE IMAGE 1 -->
                 <figure class="article-image">
-                    <img src="images/surprise_expected_vs_real.webp" alt="Atmospheric illustration of a person standing in their open doorway in the morning: a soft, ghosted version of the calm street they expected overlays the doorway, while the real view beyond is subtly busier and more turbulent — the gap between expectation and reality that the brain registers as a prediction error" loading="lazy">
+                    <img src="images/surprise_expected_vs_real.webp" alt="Atmospheric illustration of a person standing in their open doorway in the morning: a soft, ghosted version of the calm street they expected overlays the doorway, while the real view beyond is subtly busier and more turbulent — the gap between expectation and reality that the brain registers as a prediction error" width="1600" height="900" loading="lazy" decoding="async">
                     <figcaption>The brain forecasts the day before it arrives. When the real morning doesn&rsquo;t match the one it pictured, that gap &mdash; the prediction error &mdash; is what a migraine-prone brain feels most acutely.&nbsp;[4]&nbsp;[5]</figcaption>
                 </figure>
 
@@ -334,7 +361,7 @@
 
                 <!-- INLINE IMAGE 2 -->
                 <figure class="article-image">
-                    <img src="images/surprise_boring_morning.webp" alt="Atmospheric illustration of a person sitting calmly at a small table by a window in soft dawn light, hands around a warm mug, an open notebook and green pen nearby, a simple wall clock at an ordinary early hour — a deliberately unremarkable, predictable morning that protects the nervous system" loading="lazy">
+                    <img src="images/surprise_boring_morning.webp" alt="Atmospheric illustration of a person sitting calmly at a small table by a window in soft dawn light, hands around a warm mug, an open notebook and green pen nearby, a simple wall clock at an ordinary early hour — a deliberately unremarkable, predictable morning that protects the nervous system" width="1600" height="900" loading="lazy" decoding="async">
                     <figcaption>&ldquo;Boring&rdquo; as protection: a morning that arrives on schedule lets the body&rsquo;s clock prepare in advance, lowering the surprise &mdash; and the prediction errors &mdash; a migraine brain has to absorb.&nbsp;[12]&nbsp;[13]</figcaption>
                 </figure>
 
@@ -439,7 +466,7 @@
                 <!-- ABOUT AUTHOR + FOOTER -->
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

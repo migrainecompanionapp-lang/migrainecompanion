@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -188,6 +189,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Neck Connection: When Your Spine Talks to Your Brain",
+            "item": "https://mi-companion.com/article-neck-connection.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="understanding">
     <header>
@@ -198,7 +225,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/neck_connection_hero.webp" alt="A person sitting in a dark room, touching the back of their neck, with two streams of light — lavender from the head and green from the spine — converging at the skull base">
+            <img src="images/neck_connection_hero.webp" alt="A person sitting in a dark room, touching the back of their neck, with two streams of light — lavender from the head and green from the spine — converging at the skull base" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Understanding</span>
                 <h1>The Neck Connection: When Your Spine Talks to Your Brain</h1>
@@ -266,7 +293,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/neck_tcc_highway.webp" alt="The Highway Interchange — trigeminal nerve and cervical nerves C1–C3 converge at the trigeminocervical complex (TCC), sending one merged signal to the brain" loading="lazy">
+                    <img src="images/neck_tcc_highway.webp" alt="The Highway Interchange — trigeminal nerve and cervical nerves C1–C3 converge at the trigeminocervical complex (TCC), sending one merged signal to the brain" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Highway Interchange &mdash; two neural &ldquo;roads&rdquo; merge at the trigeminocervical complex. Your brain receives one signal and cannot determine whether it came from the head or the neck. [4, 5, 15]</figcaption>
                 </figure>
 
@@ -306,7 +333,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/neck_sensitization_loop.webp" alt="The Sensitization Loop — a four-station cycle showing neck tension, TCC amplification, migraine attack, and central sensitization feeding back into each other" loading="lazy">
+                    <img src="images/neck_sensitization_loop.webp" alt="The Sensitization Loop — a four-station cycle showing neck tension, TCC amplification, migraine attack, and central sensitization feeding back into each other" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Loop Tightens &mdash; neck tension feeds the trigeminocervical complex, which amplifies migraine, which sensitizes the nervous system, which amplifies neck tension. Breaking the cycle requires addressing both sides. [1, 13, 14, 16]</figcaption>
                 </figure>
 
@@ -380,7 +407,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

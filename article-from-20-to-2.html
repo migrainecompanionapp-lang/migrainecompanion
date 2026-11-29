@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -294,6 +295,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "From 20 Days to 2: Stories of Successful Management",
+            "item": "https://mi-companion.com/article-from-20-to-2.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="personal-story">
     <header>
@@ -305,7 +332,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/management_threshold_doorway.webp" alt="A solitary figure standing in a doorway between a dark room and a quiet luminous garden at dawn">
+            <img src="images/management_threshold_doorway.webp" alt="A solitary figure standing in a doorway between a dark room and a quiet luminous garden at dawn" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Personal Story</span>
                 <h1>From 20 Days to 2: Stories of Successful Management</h1>
@@ -387,7 +414,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/management_morning_run.webp" alt="A solitary runner on a quiet residential street in the blue hour before dawn">
+                    <img src="images/management_morning_run.webp" alt="A solitary runner on a quiet residential street in the blue hour before dawn" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The simplest prescription is the hardest to fill. A body in motion as medicine.</figcaption>
                 </figure>
 
@@ -413,7 +440,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/management_diary_connections.webp" alt="Hands writing in a diary surrounded by luminous threads connecting to icons of daily life — pillow, running shoe, plate, clock">
+                    <img src="images/management_diary_connections.webp" alt="Hands writing in a diary surrounded by luminous threads connecting to icons of daily life — pillow, running shoe, plate, clock" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The diary as the instrument that reveals the invisible connections between life and migraine.</figcaption>
                 </figure>
 
@@ -555,7 +582,7 @@
                 <!-- ====== FOOTER SECTION ====== -->
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -237,6 +238,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Psilocybin and Migraine: What the Research Actually Shows",
+            "item": "https://mi-companion.com/article-psilocybin-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -247,7 +274,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/psilocybin_forbidden_molecule_hero.webp" alt="Atmospheric illustration of a glowing indole ring molecular structure floating behind cracked glass with a Schedule I padlock — representing the paradox of a molecule structurally related to approved migraine drugs but classified as having no medical use">
+            <img src="images/psilocybin_forbidden_molecule_hero.webp" alt="Atmospheric illustration of a glowing indole ring molecular structure floating behind cracked glass with a Schedule I padlock — representing the paradox of a molecule structurally related to approved migraine drugs but classified as having no medical use" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Science</span>
                 <h1>The Forbidden Molecule: Psilocybin, Psychedelics, and the Future of Migraine</h1>
@@ -308,7 +335,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/psilocybin_family_resemblance_infographic.webp" alt="Scientific infographic comparing the molecular structures of serotonin, psilocin, and sumatriptan side by side — highlighting their shared indole ring in teal — with identity cards showing their roles and legal status" loading="lazy">
+                    <img src="images/psilocybin_family_resemblance_infographic.webp" alt="Scientific infographic comparing the molecular structures of serotonin, psilocin, and sumatriptan side by side — highlighting their shared indole ring in teal — with identity cards showing their roles and legal status" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Family Resemblance: serotonin, psilocin, and sumatriptan share the same indole ring backbone &mdash; the molecular key that opens serotonin receptors. Same key. Same lock. Different legal status.</figcaption>
                 </figure>
 
@@ -361,7 +388,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/psilocybin_dendritic_rewiring_infographic.webp" alt="Scientific infographic comparing dendritic spine density before and after a single psilocybin dose — showing sparse and atrophied spines on the left transforming into dense and restored spines on the right within 24 hours, with data showing 10 percent increase persisting one month" loading="lazy">
+                    <img src="images/psilocybin_dendritic_rewiring_infographic.webp" alt="Scientific infographic comparing dendritic spine density before and after a single psilocybin dose — showing sparse and atrophied spines on the left transforming into dense and restored spines on the right within 24 hours, with data showing 10 percent increase persisting one month" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Rewiring: a single dose of psilocybin increased dendritic spine size and density by ~10% within 24 hours in mouse frontal cortex &mdash; changes that persisted for at least one month. Based on Shao et al., Neuron, 2021.</figcaption>
                 </figure>
 
@@ -382,7 +409,7 @@
 
                 <section class="article-section">
                     <aside class="book-plug" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:38px 0;padding:22px 24px;background:rgba(197,160,89,0.06);border:1px solid rgba(197,160,89,0.28);border-radius:14px;">
-<a href="https://www.amazon.com/dp/B0GSXMP1VZ" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-brain-quiet.webp" alt="The Brain That Won't Be Quiet — book cover" width="1600" height="2560" loading="lazy" decoding="async" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;"></a>
+<a href="https://www.amazon.com/dp/B0GSXMP1VZ" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-brain-quiet.webp" alt="The Brain That Won't Be Quiet — book cover" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;" width="400" height="640" loading="lazy" decoding="async"></a>
 <div style="flex:1 1 240px;min-width:0;">
 <p style="margin:0 0 6px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#c5a059;">From the Mi bookshelf</p>
 <p style="margin:0 0 6px;font-size:19px;font-weight:600;color:#c9bda8;">The Brain That Won't Be Quiet</p>
@@ -507,7 +534,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

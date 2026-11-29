@@ -53,6 +53,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -266,6 +267,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Age Nobody Talks About: Migraine After 60",
+            "item": "https://mi-companion.com/article-migraine-after-60.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -278,7 +305,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/migraine_after60_hero_window.webp" alt="An older figure stands at a tall window at dawn, watching the first light — the quiet authority of someone who has lived decades inside this condition and keeps returning to face each morning">
+        <img src="images/migraine_after60_hero_window.webp" alt="An older figure stands at a tall window at dawn, watching the first light — the quiet authority of someone who has lived decades inside this condition and keeps returning to face each morning" width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">Understanding</span>
             <h1>The Age Nobody Talks About: Migraine After 60</h1>
@@ -427,7 +454,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/migraine_after60_two_clocks.webp" alt="Two identical antique clocks side by side &mdash; one glowing with familiar warm amber light (migraine), the other with cool steel-blue urgency (giant cell arteritis) &mdash; same face, different stories inside" loading="lazy">
+                <img src="images/migraine_after60_two_clocks.webp" alt="Two identical antique clocks side by side &mdash; one glowing with familiar warm amber light (migraine), the other with cool steel-blue urgency (giant cell arteritis) &mdash; same face, different stories inside" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>Two clocks that look the same from outside &mdash; what glows within tells two entirely different&nbsp;stories&nbsp;[4][5]</figcaption>
             </figure>
 
@@ -471,7 +498,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/migraine_after60_open_hand.webp" alt="Two older experienced hands, one open and upturned, three small objects floating above the palm &mdash; a pill capsule, a storm cloud, a small human figure &mdash; held loosely, not gripped: acceptance is a different kind of holding" loading="lazy">
+                <img src="images/migraine_after60_open_hand.webp" alt="Two older experienced hands, one open and upturned, three small objects floating above the palm &mdash; a pill capsule, a storm cloud, a small human figure &mdash; held loosely, not gripped: acceptance is a different kind of holding" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>Acceptance is not surrender &mdash; it is a different quality of holding. The basis of ACT for chronic&nbsp;pain&nbsp;[11][12]</figcaption>
             </figure>
 
@@ -576,7 +603,7 @@
 
             <div id="about-author" class="article-footer">
                 <div class="author-card">
-                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. This article reflects both personal experience and current neuroscience findings.</p>

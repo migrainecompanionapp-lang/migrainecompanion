@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -188,6 +189,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Nine Months of Uncertainty: Migraine During Pregnancy",
+            "item": "https://mi-companion.com/article-migraine-pregnancy.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="understanding">
     <header>
@@ -198,7 +225,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/pregnancy_uncertainty_hero.webp" alt="A pregnant woman standing at a window at dawn, one hand on her temple, the other on her belly, as the landscape transitions from storm clouds to golden light">
+            <img src="images/pregnancy_uncertainty_hero.webp" alt="A pregnant woman standing at a window at dawn, one hand on her temple, the other on her belly, as the landscape transitions from storm clouds to golden light" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Understanding</span>
                 <h1>Nine Months of Uncertainty: Migraine During Pregnancy</h1>
@@ -259,7 +286,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/pregnancy_hormonal_landscape.webp" alt="The Hormonal Landscape — infographic comparing jagged menstrual estrogen cycles with the smooth rising curve of pregnancy estrogen, plus trimester improvement rates of 46.8%, 83%, and 87%" loading="lazy">
+                    <img src="images/pregnancy_hormonal_landscape.webp" alt="The Hormonal Landscape — infographic comparing jagged menstrual estrogen cycles with the smooth rising curve of pregnancy estrogen, plus trimester improvement rates of 46.8%, 83%, and 87%" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Hormonal Landscape &mdash; why the second trimester might be the best three months your brain has had in years. Data: Granella et al., Headache, 1993, n=1,300. [4, 7, 8]</figcaption>
                 </figure>
 
@@ -293,7 +320,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/pregnancy_medication_toolkit.webp" alt="The Toolkit — infographic showing medications off the table (ergotamines, valproic acid, CGRP antibodies) versus those still available (acetaminophen, NSAIDs in T2, sumatriptan, preventive options) with trimester safety timeline" loading="lazy">
+                    <img src="images/pregnancy_medication_toolkit.webp" alt="The Toolkit — infographic showing medications off the table (ergotamines, valproic acid, CGRP antibodies) versus those still available (acetaminophen, NSAIDs in T2, sumatriptan, preventive options) with trimester safety timeline" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Toolkit &mdash; what stays, what goes, and what has a trimester-specific window. [12, 16, 17, 19]</figcaption>
                 </figure>
 
@@ -322,7 +349,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/pregnancy_breastfeeding_shield.webp" alt="The Shield — illustration of a mother breastfeeding inside a warm protective dome of light, while the hormonal storm of estrogen withdrawal swirls outside, with data comparing 100% formula-fed recurrence versus 43.2% breastfed recurrence at one month" loading="lazy">
+                    <img src="images/pregnancy_breastfeeding_shield.webp" alt="The Shield — illustration of a mother breastfeeding inside a warm protective dome of light, while the hormonal storm of estrogen withdrawal swirls outside, with data comparing 100% formula-fed recurrence versus 43.2% breastfed recurrence at one month" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Shield &mdash; why breastfeeding may be the most powerful postpartum migraine prevention. Data: Sances et al., Cephalalgia, 2003. [25, 26]</figcaption>
                 </figure>
 
@@ -416,7 +443,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

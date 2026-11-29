@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -231,6 +232,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Learning to Control the Uncontrollable: Biofeedback for Migraine",
+            "item": "https://mi-companion.com/article-biofeedback-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -242,7 +269,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/biofeedback_quiet_room.webp" alt="Atmospheric illustration of a hand with a biofeedback sensor on the fingertip, resting on a dark surface in front of a softly glowing screen showing a calm waveform &mdash; the quiet moment of learning to control your body's invisible responses">
+            <img src="images/biofeedback_quiet_room.webp" alt="Atmospheric illustration of a hand with a biofeedback sensor on the fingertip, resting on a dark surface in front of a softly glowing screen showing a calm waveform &mdash; the quiet moment of learning to control your body's invisible responses" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Self-Care</span>
                 <h1>Learning to Control the Uncontrollable: Biofeedback for Migraine</h1>
@@ -310,7 +337,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/biofeedback_three_types.webp" alt="Infographic comparing three types of biofeedback for migraine &mdash; Thermal, EMG, and HRV &mdash; with what each measures, how it works, key evidence, and who benefits most" loading="lazy">
+                    <img src="images/biofeedback_three_types.webp" alt="Infographic comparing three types of biofeedback for migraine &mdash; Thermal, EMG, and HRV &mdash; with what each measures, how it works, key evidence, and who benefits most" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Three Types of Biofeedback for Migraine: each targets a different aspect of autonomic dysregulation. All three carry Grade A evidence. Data from references&nbsp;[1],&nbsp;[5],&nbsp;[7],&nbsp;[8].</figcaption>
                 </figure>
 
@@ -439,7 +466,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

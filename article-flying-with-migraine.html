@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -256,6 +257,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Flying with a Ticking Clock: How to Survive Air Travel with Migraine",
+            "item": "https://mi-companion.com/article-flying-with-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -266,7 +293,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/flight_window_aura.webp" alt="View through an airplane window at dawn with abstract migraine aura patterns shimmering across the glass — a visual metaphor for seeing the world differently through a migraine brain">
+            <img src="images/flight_window_aura.webp" alt="View through an airplane window at dawn with abstract migraine aura patterns shimmering across the glass — a visual metaphor for seeing the world differently through a migraine brain" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Self-Care</span>
                 <h1>Flying with a Ticking Clock: How to Survive Air Travel with Migraine</h1>
@@ -324,7 +351,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/flight_oxygen_brain.webp" alt="Scientific infographic showing four cabin environment threat vectors — hypoxia, cabin pressure, CGRP elevation, and rapid descent — converging on a cross-section of a migraine brain inside an airplane fuselage at cruising altitude" loading="lazy">
+                    <img src="images/flight_oxygen_brain.webp" alt="Scientific infographic showing four cabin environment threat vectors — hypoxia, cabin pressure, CGRP elevation, and rapid descent — converging on a cross-section of a migraine brain inside an airplane fuselage at cruising altitude" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Perfect Storm at 35,000 Feet: four cabin environment factors converge on the migraine brain during flight. Data from references [3], [4], [5].</figcaption>
                 </figure>
 
@@ -369,7 +396,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/flight_migraine_kit.webp" alt="Top-down knolling illustration of a complete migraineur flight survival kit organized by three flight phases: Airport, In-Flight, and Descent and Arrival — including FL-41 lenses, noise-canceling headphones, electrolytes, water bottle, compression socks, peppermint oil, eye mask, medication kit, melatonin, and prescription documents" loading="lazy">
+                    <img src="images/flight_migraine_kit.webp" alt="Top-down knolling illustration of a complete migraineur flight survival kit organized by three flight phases: Airport, In-Flight, and Descent and Arrival — including FL-41 lenses, noise-canceling headphones, electrolytes, water bottle, compression socks, peppermint oil, eye mask, medication kit, melatonin, and prescription documents" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Flight Kit: what 30 years of migraine taught me to pack. Every item addresses a peer-reviewed trigger.</figcaption>
                 </figure>
 
@@ -484,7 +511,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> — 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -307,6 +308,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Silent Partner: A Letter from Someone Who Loves a Migraineur",
+            "item": "https://mi-companion.com/article-silent-partner.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="personal-story">
     <header>
@@ -318,7 +345,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/silent_partner_hallway_door.webp" alt="A solitary figure standing in a warm hallway facing a closed bedroom door, holding two movie tickets — the silent partner's vigil while migraine takes their loved one away">
+            <img src="images/silent_partner_hallway_door.webp" alt="A solitary figure standing in a warm hallway facing a closed bedroom door, holding two movie tickets — the silent partner's vigil while migraine takes their loved one away" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Personal Story</span>
                 <h1>The Silent Partner: A Letter from Someone Who Loves a Migraineur</h1>
@@ -396,7 +423,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/silent_partner_third_person_couch.webp" alt="Two people sitting on a couch turned toward each other with a translucent smoke-like silhouette between them — migraine as the uninvited third person in every room">
+                    <img src="images/silent_partner_third_person_couch.webp" alt="Two people sitting on a couch turned toward each other with a translucent smoke-like silhouette between them — migraine as the uninvited third person in every room" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Migraine as the third person in the room &mdash; present but uninvited. Externalization helps couples face the intruder together.</figcaption>
                 </figure>
 
@@ -485,7 +512,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/silent_partner_reauthoring_walk.webp" alt="Two people walking hand in hand down a golden-hour path seen from behind, their long shadows stretching back with a fading third shadow between them — migraine diminishing as the couple moves forward together">
+                    <img src="images/silent_partner_reauthoring_walk.webp" alt="Two people walking hand in hand down a golden-hour path seen from behind, their long shadows stretching back with a fading third shadow between them — migraine diminishing as the couple moves forward together" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Re-authoring the story &mdash; the couple walks forward together while migraine&rsquo;s shadow fades behind them.</figcaption>
                 </figure>
 
@@ -566,7 +593,7 @@
                 <!-- ====== FOOTER SECTION ====== -->
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

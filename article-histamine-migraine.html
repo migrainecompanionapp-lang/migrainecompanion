@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -194,6 +195,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Histamine Connection: The Trigger Hiding in Your \"Healthy\" Foods",
+            "item": "https://mi-companion.com/article-histamine-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="triggers">
     <header>
@@ -204,7 +231,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/histamine_wellness_food_betrayal.webp" alt="Atmospheric illustration of an elegant table spread of wellness foods — avocado, aged cheese, kombucha, fermented vegetables, wine — with thin luminous amber threads rising from each food and converging into a golden cloud above, representing histamine accumulation from healthy foods">
+            <img src="images/histamine_wellness_food_betrayal.webp" alt="Atmospheric illustration of an elegant table spread of wellness foods — avocado, aged cheese, kombucha, fermented vegetables, wine — with thin luminous amber threads rising from each food and converging into a golden cloud above, representing histamine accumulation from healthy foods" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Triggers</span>
                 <h1>The Histamine Connection: The Trigger Hiding in Your &ldquo;Healthy&rdquo; Foods</h1>
@@ -286,7 +313,7 @@
 
                 <!-- INLINE IMAGE: Mast Cell-CGRP Loop -->
                 <figure class="article-image">
-                    <img src="images/histamine_mast_cell_cgrp_loop.webp" alt="Cinematic scientific illustration showing the mast cell-CGRP feedback loop — a circular pathway where a mast cell releases histamine, which activates H1 receptors causing vasodilation, which triggers the trigeminal nerve, which releases CGRP neuropeptides that return to degranulate the mast cell again — with a gepant pill icon showing where modern medications interrupt the cycle" loading="lazy">
+                    <img src="images/histamine_mast_cell_cgrp_loop.webp" alt="Cinematic scientific illustration showing the mast cell-CGRP feedback loop — a circular pathway where a mast cell releases histamine, which activates H1 receptors causing vasodilation, which triggers the trigeminal nerve, which releases CGRP neuropeptides that return to degranulate the mast cell again — with a gepant pill icon showing where modern medications interrupt the cycle" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The self-reinforcing pain cycle: histamine triggers CGRP release, which triggers more histamine &mdash; the same loop that modern anti-CGRP medications are designed to break. Based on Guan et al., Molecular Pain (2023) and Spekker et al., Biomedicines (2022). [9, 10]</figcaption>
                 </figure>
 
@@ -443,7 +470,7 @@
                 <!-- ABOUT AUTHOR -->
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

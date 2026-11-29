@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -188,6 +189,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The CGRP Revolution: The Molecule That Changed Everything",
+            "item": "https://mi-companion.com/article-cgrp-revolution.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="science">
     <header>
@@ -198,7 +225,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/cgrp_molecule_hero.webp" alt="A luminous CGRP peptide molecule glowing green in dark neural space, surrounded by trigeminal nerve fibers and blood vessels — the discovery that changed migraine treatment">
+            <img src="images/cgrp_molecule_hero.webp" alt="A luminous CGRP peptide molecule glowing green in dark neural space, surrounded by trigeminal nerve fibers and blood vessels — the discovery that changed migraine treatment" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Science</span>
                 <h1>The CGRP Revolution: The Molecule That Changed Everything</h1>
@@ -280,7 +307,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/cgrp_40_year_journey.webp" alt="The 40-Year Journey — timeline infographic from CGRP discovery in 1982 through the setback era to 8 FDA-approved therapies and first-line status in 2024" loading="lazy">
+                    <img src="images/cgrp_40_year_journey.webp" alt="The 40-Year Journey — timeline infographic from CGRP discovery in 1982 through the setback era to 8 FDA-approved therapies and first-line status in 2024" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The 40-Year Journey &mdash; from gene discovery to first-line therapy. The longest bench-to-bedside story in migraine. [6&ndash;12, 15, 17, 22]</figcaption>
                 </figure>
 
@@ -330,7 +357,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/cgrp_borrowed_vs_built.webp" alt="Borrowed vs Built — comparison infographic showing old repurposed migraine preventives versus new CGRP-targeted therapies, with HER-MES trial head-to-head data" loading="lazy">
+                    <img src="images/cgrp_borrowed_vs_built.webp" alt="Borrowed vs Built — comparison infographic showing old repurposed migraine preventives versus new CGRP-targeted therapies, with HER-MES trial head-to-head data" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Borrowed vs. Built &mdash; why migraine finally needed its own medicine. HER-MES data: Reuter et al., Cephalalgia, 2022. [1, 2, 17]</figcaption>
                 </figure>
 
@@ -427,7 +454,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

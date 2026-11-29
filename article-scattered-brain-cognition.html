@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -245,6 +246,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Scattered Brain: How Migraine Rewires Your Memory and Focus",
+            "item": "https://mi-companion.com/article-scattered-brain-cognition.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -256,7 +283,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/scattered_brain_hero.webp" alt="Atmospheric illustration of a luminous brain floating in deep space — the left hemisphere glowing with active teal neural connections, the right hemisphere dimmed with interrupted lavender threads and extinguished nodes — visualizing how migraine scatters the brain's communication network">
+            <img src="images/scattered_brain_hero.webp" alt="Atmospheric illustration of a luminous brain floating in deep space — the left hemisphere glowing with active teal neural connections, the right hemisphere dimmed with interrupted lavender threads and extinguished nodes — visualizing how migraine scatters the brain's communication network" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Science</span>
                 <h1>The Scattered Brain: How Migraine Rewires Your Memory and Focus</h1>
@@ -309,7 +336,7 @@
 
                 <section class="article-section">
                     <aside class="book-plug" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:38px 0;padding:22px 24px;background:rgba(197,160,89,0.06);border:1px solid rgba(197,160,89,0.28);border-radius:14px;">
-<a href="https://www.amazon.com/dp/B0GSXMP1VZ" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-brain-quiet.webp" alt="The Brain That Won't Be Quiet — book cover" width="1600" height="2560" loading="lazy" decoding="async" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;"></a>
+<a href="https://www.amazon.com/dp/B0GSXMP1VZ" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-brain-quiet.webp" alt="The Brain That Won't Be Quiet — book cover" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;" width="400" height="640" loading="lazy" decoding="async"></a>
 <div style="flex:1 1 240px;min-width:0;">
 <p style="margin:0 0 6px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#c5a059;">From the Mi bookshelf</p>
 <p style="margin:0 0 6px;font-size:19px;font-weight:600;color:#c9bda8;">The Brain That Won't Be Quiet</p>
@@ -348,7 +375,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/scattered_brain_networks.webp" alt="Constellation-map illustration of two disrupted brain networks on a dark void: the warm Default Mode Network on the left with cream and green nodes connected by flowing threads, and the teal Central Executive Network on the right with more structured connections — between them, thin lavender threads fail to connect across the gap, with orphaned nodes drifting in the space between, representing interrupted communication in the migraine brain" loading="lazy">
+                    <img src="images/scattered_brain_networks.webp" alt="Constellation-map illustration of two disrupted brain networks on a dark void: the warm Default Mode Network on the left with cream and green nodes connected by flowing threads, and the teal Central Executive Network on the right with more structured connections — between them, thin lavender threads fail to connect across the gap, with orphaned nodes drifting in the space between, representing interrupted communication in the migraine brain" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The two networks most disrupted by migraine: the Default Mode Network (memory, imagination, self-knowledge) and the Central Executive Network (attention, working memory). In migraineurs, the connections between them &mdash; and with the insula &mdash; are measurably altered even between attacks.<sup>&nbsp;[7]</sup></figcaption>
                 </figure>
 
@@ -386,7 +413,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/scattered_brain_ml_prediction.webp" alt="Atmospheric illustration of a human wrist wearing a small wearable device with a teal glowing screen, three colored biometric signal waves — heart rate in teal, skin temperature in amber, EMG in green — flowing rightward across a dark void and converging at a single luminous prediction node, above which the sky shows the faintest warm amber glow before any symptom has arrived, visualizing machine learning detecting migraine before it begins" loading="lazy">
+                    <img src="images/scattered_brain_ml_prediction.webp" alt="Atmospheric illustration of a human wrist wearing a small wearable device with a teal glowing screen, three colored biometric signal waves — heart rate in teal, skin temperature in amber, EMG in green — flowing rightward across a dark void and converging at a single luminous prediction node, above which the sky shows the faintest warm amber glow before any symptom has arrived, visualizing machine learning detecting migraine before it begins" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Machine learning trained on wearable biometric data &mdash; heart rate, skin temperature, EMG &mdash; can predict next-day migraine attacks before symptoms appear. A 2023 Norwegian study achieved meaningful accuracy using a random forest classifier on&nbsp;18 participants.<sup>&nbsp;[13]</sup></figcaption>
                 </figure>
 
@@ -477,7 +504,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

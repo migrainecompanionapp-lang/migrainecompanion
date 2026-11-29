@@ -54,6 +54,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -243,6 +244,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Mi Lab Explained: Your Personal Migraine Laboratory",
+            "item": "https://mi-companion.com/article-mi-lab-explained.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -255,7 +282,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/mi_lab_hero.webp" alt="Atmospheric illustration of a scientific laboratory workbench at dawn — glass flasks with teal, amber, and lavender glowing liquids, a balance scale with a coffee bean, botanical specimens, and an open notebook with a caffeine decay curve. Dark forest background with colored light pools.">
+        <img src="images/mi_lab_hero.webp" alt="Atmospheric illustration of a scientific laboratory workbench at dawn — glass flasks with teal, amber, and lavender glowing liquids, a balance scale with a coffee bean, botanical specimens, and an open notebook with a caffeine decay curve. Dark forest background with colored light pools." width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">App Guide</span>
             <h1>Mi Lab Explained: Your Personal Migraine Laboratory</h1>
@@ -315,7 +342,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/mi_lab_two_genes.webp" alt="Abstract atmospheric illustration of two luminous rivers of light flowing through a dark organic landscape — one warm gold representing CYP1A2 metabolism, one cool lavender representing ADORA2A sensitivity — converging at a single glowing node in the lower center, representing the unique intersection of each person's caffeine profile." loading="lazy">
+                <img src="images/mi_lab_two_genes.webp" alt="Abstract atmospheric illustration of two luminous rivers of light flowing through a dark organic landscape — one warm gold representing CYP1A2 metabolism, one cool lavender representing ADORA2A sensitivity — converging at a single glowing node in the lower center, representing the unique intersection of each person's caffeine profile." width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>CYP1A2 and ADORA2A: two independent biological rivers converging into one personal caffeine profile. The intersection determines your thresholds &mdash; no two people land in exactly the same place.&nbsp;<sup>[3][4][5]</sup></figcaption>
             </figure>
 
@@ -336,7 +363,7 @@
             </section>
 
             <figure class="article-image-phone">
-                <img src="images/screenshot_profile_result.webp" alt="Migraine Companion Caffeine Profile result screen showing Nervous Sprinter profile with a gold lightning bolt icon, Metabolism score bar at 60 and Sensitivity score bar at 100, and Your Personal Rules section listing Coffee Deadline 2:00 PM, Max Daily Dose 200mg, Main Enemy Anxiety overload, Weekend Strategy Same time half dose, During Attack Stop immediately, If Quitting Reduce 25% per week." loading="lazy">
+                <img src="images/screenshot_profile_result.webp" alt="Migraine Companion Caffeine Profile result screen showing Nervous Sprinter profile with a gold lightning bolt icon, Metabolism score bar at 60 and Sensitivity score bar at 100, and Your Personal Rules section listing Coffee Deadline 2:00 PM, Max Daily Dose 200mg, Main Enemy Anxiety overload, Weekend Strategy Same time half dose, During Attack Stop immediately, If Quitting Reduce 25% per week." width="591" height="1280" loading="lazy" decoding="async">
                 <figcaption>The Caffeine Profile result screen &mdash; Nervous Sprinter: fast metabolizer, high ADORA2A sensitivity. Metabolism and Sensitivity scores shown as 3D progress bars. Personal Rules generated automatically from your genetic archetype.</figcaption>
             </figure>
 
@@ -355,7 +382,7 @@
             </section>
 
             <figure class="article-image-phone">
-                <img src="images/screenshot_whats_in_my_cup.webp" alt="Migraine Companion What's in My Cup screen showing Cold Brew selected with 1 serving, displaying 200mg caffeine in large text, Clears your system by 3:22 PM notification, a Caffeine in your blood exponential decay chart with green curve showing half-life markers at Now, plus 7h 50%, and plus 29h approximately zero, and a Safe Zone card at the bottom confirming the user is within their safe window." loading="lazy">
+                <img src="images/screenshot_whats_in_my_cup.webp" alt="Migraine Companion What's in My Cup screen showing Cold Brew selected with 1 serving, displaying 200mg caffeine in large text, Clears your system by 3:22 PM notification, a Caffeine in your blood exponential decay chart with green curve showing half-life markers at Now, plus 7h 50%, and plus 29h approximately zero, and a Safe Zone card at the bottom confirming the user is within their safe window." width="591" height="1280" loading="lazy" decoding="async">
                 <figcaption>&ldquo;What&rsquo;s in My Cup&rdquo; &mdash; 200&nbsp;mg Cold Brew through a Nervous Sprinter&rsquo;s half-life of&nbsp;~7h. The exponential decay curve shows exactly when caffeine becomes negligible. Safe Zone confirmed for a 10:51&nbsp;AM drink.&nbsp;<sup>[1]</sup></figcaption>
             </figure>
 
@@ -369,7 +396,7 @@
             </section>
 
             <figure class="article-image-phone">
-                <img src="images/screenshot_coffee_shop_card.webp" alt="Migraine Companion Coffee Shop Card screen showing Espresso selected with a highlighted chip among Coffee, Tea, Energy, and Soda categories. An info bar reads 63mg per shot 1 oz and your limit 200mg. Below, a dark card shows My Caffeine Card with Nervous Sprinter profile, My drink Espresso, Daily limit 3 shot per day, Deadline 2:00 PM, Max caffeine 200mg, and a Share Card green button at the bottom." loading="lazy">
+                <img src="images/screenshot_coffee_shop_card.webp" alt="Migraine Companion Coffee Shop Card screen showing Espresso selected with a highlighted chip among Coffee, Tea, Energy, and Soda categories. An info bar reads 63mg per shot 1 oz and your limit 200mg. Below, a dark card shows My Caffeine Card with Nervous Sprinter profile, My drink Espresso, Daily limit 3 shot per day, Deadline 2:00 PM, Max caffeine 200mg, and a Share Card green button at the bottom." width="591" height="1280" loading="lazy" decoding="async">
                 <figcaption>Coffee Shop Card for Nervous Sprinter &mdash; Espresso selected. Instantly calculates 3&nbsp;shots/day within 200&nbsp;mg limit. Shareable with one tap. The caffeine arithmetic done before you reach the counter.&nbsp;<sup>[7]</sup></figcaption>
             </figure>
 
@@ -388,7 +415,7 @@
             </section>
 
             <figure class="article-image-phone">
-                <img src="images/screenshot_gentle_exit.webp" alt="Migraine Companion Gentle Exit weekly plan screen showing four week cards. Week 1: Mountain Dew to Green Tea, 83mg, green progress bar, Mt. Dew times 1 and Green Tea times 1 chips. Week 2: Mountain Dew to Green Tea, 56mg. Week 3: Green Tea to Decaf Coffee, 35mg. Week 4: Green Tea to Decaf Coffee, 14mg, Decaf times 2 chip. Each card has a tip in italic text beneath." loading="lazy">
+                <img src="images/screenshot_gentle_exit.webp" alt="Migraine Companion Gentle Exit weekly plan screen showing four week cards. Week 1: Mountain Dew to Green Tea, 83mg, green progress bar, Mt. Dew times 1 and Green Tea times 1 chips. Week 2: Mountain Dew to Green Tea, 56mg. Week 3: Green Tea to Decaf Coffee, 35mg. Week 4: Green Tea to Decaf Coffee, 14mg, Decaf times 2 chip. Each card has a tip in italic text beneath." width="591" height="1280" loading="lazy" decoding="async">
                 <figcaption>Gentle Exit weekly substitution plan &mdash; 110&nbsp;mg/day to caffeine-free over 6&nbsp;weeks. Each step replaces rather than simply removes, keeping the adenosine rebound below the migraine threshold.&nbsp;<sup>[6][8]</sup></figcaption>
             </figure>
 
@@ -484,7 +511,7 @@
 
             <div id="about-author" class="article-footer">
                 <div class="author-card">
-                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. Mi Lab was built to solve the problem he faced personally: no tool existed that treated caffeine as a personalized pharmacological question rather than a generic warning.</p>

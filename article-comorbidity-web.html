@@ -53,6 +53,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -247,6 +248,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Comorbidity Web: Migraine's Hidden Links to Everything Else",
+            "item": "https://mi-companion.com/article-comorbidity-web.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -259,7 +286,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/comorbidity_neural_web.webp" alt="A luminous bioluminescent web of neural connections &mdash; six glowing nodes in blue, lavender, amber, sand, and teal, connected by organic luminous threads floating in deep dark space &mdash; the invisible biological network linking migraine to depression, anxiety, fibromyalgia, IBS, and Raynaud&rsquo;s">
+        <img src="images/comorbidity_neural_web.webp" alt="A luminous bioluminescent web of neural connections &mdash; six glowing nodes in blue, lavender, amber, sand, and teal, connected by organic luminous threads floating in deep dark space &mdash; the invisible biological network linking migraine to depression, anxiety, fibromyalgia, IBS, and Raynaud&rsquo;s" width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">Understanding</span>
             <h1>The Comorbidity Web</h1>
@@ -335,7 +362,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/comorbidity_central_sensitization.webp" alt="A solitary figure seated in a dark room, concentric rings of steel-blue and lavender light radiating outward from the chest &mdash; the visual metaphor of central sensitization: a nervous system that cannot stop transmitting" loading="lazy">
+                <img src="images/comorbidity_central_sensitization.webp" alt="A solitary figure seated in a dark room, concentric rings of steel-blue and lavender light radiating outward from the chest &mdash; the visual metaphor of central sensitization: a nervous system that cannot stop transmitting" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>Central sensitization: the nervous system that has been taught to amplify. The alarm that never fully&nbsp;quiets&nbsp;[8][9][10]</figcaption>
             </figure>
 
@@ -380,7 +407,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/comorbidity_organs_connected.webp" alt="A softly glowing human silhouette with five icons orbiting it &mdash; a brain (depression), a heart (anxiety), an intestinal coil (IBS), a widespread pain figure (fibromyalgia), two pale hands (Raynaud&rsquo;s) &mdash; each connected to the body by luminous colored threads: one system, five voices" loading="lazy">
+                <img src="images/comorbidity_organs_connected.webp" alt="A softly glowing human silhouette with five icons orbiting it &mdash; a brain (depression), a heart (anxiety), an intestinal coil (IBS), a widespread pain figure (fibromyalgia), two pale hands (Raynaud&rsquo;s) &mdash; each connected to the body by luminous colored threads: one system, five voices" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>One nervous system, five expressions. The same dysregulation speaking through different&nbsp;organs&nbsp;[4][5][6][7]</figcaption>
             </figure>
 
@@ -495,7 +522,7 @@
 
             <div id="about-author" class="article-footer">
                 <div class="author-card">
-                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. This article reflects both personal experience and current peer-reviewed neuroscience.</p>

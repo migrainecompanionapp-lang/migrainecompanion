@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -237,6 +238,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Green Light Experiment: The Wavelength That Calms Migraine",
+            "item": "https://mi-companion.com/article-green-light-therapy.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -248,7 +275,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/green_light_hero_therapy_room.webp" alt="Person sitting in a darkened room bathed in soft narrow-band green light from a single lamp — the only light source in the space, a scene of quiet relief during a migraine attack">
+            <img src="images/green_light_hero_therapy_room.webp" alt="Person sitting in a darkened room bathed in soft narrow-band green light from a single lamp — the only light source in the space, a scene of quiet relief during a migraine attack" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Self-Care</span>
                 <h1>The Green Light Experiment: One Wavelength That Calms the Migraine Brain</h1>
@@ -311,7 +338,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/green_light_spectrum_migraine.webp" alt="Scientific infographic mapping the visible light spectrum against migraine pain response — blue zone (480 nm ipRGC peak), green gap (520 nm pain reduced ~20%), and amber-red zone (590 nm second pain pathway) with annotated data callouts" loading="lazy">
+                    <img src="images/green_light_spectrum_migraine.webp" alt="Scientific infographic mapping the visible light spectrum against migraine pain response — blue zone (480 nm ipRGC peak), green gap (520 nm pain reduced ~20%), and amber-red zone (590 nm second pain pathway) with annotated data callouts" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The wavelength map: pain is a geography with one safe passage. Blue (480&nbsp;nm) and amber-red (590&nbsp;nm) activate two distinct pain pathways. Green (520&nbsp;nm) falls in the gap &mdash; generating the smallest electrical signals in the migraine eye and brain.&nbsp;Sources: Noseda et&nbsp;al., <em>Brain</em>, 2016. n=69.&nbsp;[2][3]</figcaption>
                 </figure>
 
@@ -326,7 +353,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/green_light_brain_pathway.webp" alt="Neuro-illustration showing the retina-to-spinal-cord pathway — green light enters through cone photoreceptors, travels to the vLGN enkephalin neurons in the brainstem, then down to the dorsal horn where beta-endorphin and enkephalin are released" loading="lazy">
+                    <img src="images/green_light_brain_pathway.webp" alt="Neuro-illustration showing the retina-to-spinal-cord pathway — green light enters through cone photoreceptors, travels to the vLGN enkephalin neurons in the brainstem, then down to the dorsal horn where beta-endorphin and enkephalin are released" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The circuit: green light enters through cone photoreceptors (not&nbsp;ipRGCs), activates enkephalin neurons in the vLGN, and triggers &beta;-endorphin and enkephalin release at the spinal cord dorsal horn &mdash; your brain&rsquo;s own pain-suppression system.&nbsp;Sources: Martin et&nbsp;al., <em>J&nbsp;Pain</em>, 2021; Tang et&nbsp;al., <em>Sci&nbsp;Transl&nbsp;Med</em>, 2022.&nbsp;[4][5]</figcaption>
                 </figure>
 
@@ -408,7 +435,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/green_light_home_therapy.webp" alt="Atmospheric illustration of a bedroom at night transformed into a green light therapy space — narrow-band green lamp on bedside table as the only light source, figure resting in the green light, phone face-down, curtains drawn" loading="lazy">
+                    <img src="images/green_light_home_therapy.webp" alt="Atmospheric illustration of a bedroom at night transformed into a green light therapy space — narrow-band green lamp on bedside table as the only light source, figure resting in the green light, phone face-down, curtains drawn" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The protocol made domestic: one narrow-band lamp, all other lights off, at least two hours. The glass of water and closed diary on the nightstand are the only other requirements. Based on Lipton, Melo-Carrillo &amp; Burstein, <em>Front.&nbsp;Neurol.</em>, 2023.&nbsp;[1]</figcaption>
                 </figure>
 
@@ -471,7 +498,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
         :root {
@@ -217,6 +218,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Words We Use: How Language Shapes Your Migraine Experience",
+            "item": "https://mi-companion.com/article-language-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="narrative-therapy">
     <header>
@@ -228,7 +255,7 @@
     
     <main>
         <div class="article-hero">
-            <img src="images/language_words_between.webp" alt="A figure standing between two walls of floating word-fragments — one dark and compressing, one dissolving into warm light — representing the power of language to shape the migraine experience">
+            <img src="images/language_words_between.webp" alt="A figure standing between two walls of floating word-fragments — one dark and compressing, one dissolving into warm light — representing the power of language to shape the migraine experience" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Narrative Therapy</span>
                 <h1>The Words We Use: How Language Shapes Your Migraine Experience</h1>
@@ -397,7 +424,7 @@
 
                 <!-- === INLINE IMAGE: THE LANGUAGE AUDIT === -->
                 <figure class="article-image">
-                    <img src="images/language_audit_journal.webp" alt="Overhead view of an open journal on a dark table — left page shows crossed-out old migraine phrases fading into shadow, right page shows glowing replacements, with five icons connected by luminous threads representing the language audit steps">
+                    <img src="images/language_audit_journal.webp" alt="Overhead view of an open journal on a dark table — left page shows crossed-out old migraine phrases fading into shadow, right page shows glowing replacements, with five icons connected by luminous threads representing the language audit steps" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The language audit: old phrases gently released, new words chosen with intention. Re-authoring is not erasing your story &mdash; it&rsquo;s writing a better draft of the same life.</figcaption>
                 </figure>
 
@@ -493,7 +520,7 @@
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
                         <div class="author-avatar">
-                            <img src="images/rustam.webp" alt="Rustam Iuldashov">
+                            <img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async">
                         </div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>

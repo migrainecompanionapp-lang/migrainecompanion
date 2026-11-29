@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -232,6 +233,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sparkling Moments: Finding Joy Between the Storms",
+            "item": "https://mi-companion.com/article-sparkling-moments.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -243,7 +270,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/sparkling_moments_hero.webp" alt="A figure seated at an open window at dusk, one hand open toward a firefly that has drifted into the room — soft gold light against deep indigo, representing the sparkling moment: joy returning after the storm">
+            <img src="images/sparkling_moments_hero.webp" alt="A figure seated at an open window at dusk, one hand open toward a firefly that has drifted into the room — soft gold light against deep indigo, representing the sparkling moment: joy returning after the storm" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Narrative Therapy</span>
                 <h1>Sparkling Moments: Finding Joy Between the Storms</h1>
@@ -350,7 +377,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/sparkling_moments_journal.webp" alt="Hands writing in an open teal journal on a warm wooden table, surrounded by small meaningful objects — a pressed flower, a river stone, a fresh green leaf, a folded note — each a physical record of a sparkling moment collected over time">
+                    <img src="images/sparkling_moments_journal.webp" alt="Hands writing in an open teal journal on a warm wooden table, surrounded by small meaningful objects — a pressed flower, a river stone, a fresh green leaf, a folded note — each a physical record of a sparkling moment collected over time" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The archive: evidence that the good days existed. Each small object is a sparkling moment made physical &mdash; proof the storm was never the whole&nbsp;story.</figcaption>
                 </figure>
 
@@ -469,7 +496,7 @@
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
                         <div class="author-avatar">
-                            <img src="images/rustam.webp" alt="Rustam Iuldashov">
+                            <img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async">
                         </div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>

@@ -53,6 +53,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -230,6 +231,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Sex Talk Nobody’s Having: Intimacy, Desire, and Migraine",
+            "item": "https://mi-companion.com/article-migraine-intimacy.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -242,7 +269,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/intimacy_migraine_distance.webp" alt="Two figures in a dark bedroom at night &mdash; one sitting on the edge of the bed, one lying beneath the covers &mdash; separated by the quiet, specific distance that chronic illness creates between people who love each other">
+        <img src="images/intimacy_migraine_distance.webp" alt="Two figures in a dark bedroom at night &mdash; one sitting on the edge of the bed, one lying beneath the covers &mdash; separated by the quiet, specific distance that chronic illness creates between people who love each other" width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">Understanding</span>
             <h1>The Sex Talk Nobody&rsquo;s Having</h1>
@@ -363,7 +390,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/migraine_medication_intimacy.webp" alt="A bathroom counter at night &mdash; a blister pack of migraine medication beside a wilting flower in a small vase &mdash; one petal fallen on the dark wood surface &mdash; the quiet still life of a treatment that fixes one thing and silently costs another" loading="lazy">
+                <img src="images/migraine_medication_intimacy.webp" alt="A bathroom counter at night &mdash; a blister pack of migraine medication beside a wilting flower in a small vase &mdash; one petal fallen on the dark wood surface &mdash; the quiet still life of a treatment that fixes one thing and silently costs another" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>The medication that controls the migraine may also be shaping the desire. A conversation worth having with your&nbsp;neurologist&nbsp;[8][9][10][11]</figcaption>
             </figure>
 
@@ -400,7 +427,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/intimacy_redefined_presence.webp" alt="Two people on a warm, dimly lit couch in the late evening &mdash; one reading, one asleep against their shoulder, covered with a blanket someone arranged quietly &mdash; the specific tenderness of presence without performance" loading="lazy">
+                <img src="images/intimacy_redefined_presence.webp" alt="Two people on a warm, dimly lit couch in the late evening &mdash; one reading, one asleep against their shoulder, covered with a blanket someone arranged quietly &mdash; the specific tenderness of presence without performance" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>Closeness doesn&rsquo;t require ideal conditions. It requires presence &mdash; and sometimes, that&rsquo;s&nbsp;enough&nbsp;[14]</figcaption>
             </figure>
 
@@ -483,7 +510,7 @@
 
             <div id="about-author" class="article-footer">
                 <div class="author-card">
-                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. This article reflects both three decades of personal experience with intimacy under chronic illness, and current peer-reviewed research.</p>

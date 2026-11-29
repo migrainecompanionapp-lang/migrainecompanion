@@ -53,6 +53,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -245,6 +246,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Blind in One Eye: The Truth About Ocular and Retinal Migraine",
+            "item": "https://mi-companion.com/article-retinal-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -257,7 +284,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/retinal_migraine_eye_darkness.webp" alt="A close-up of a human face in near-darkness &mdash; one eye open and luminous, the other shrouded in a slow tide of encroaching darkness &mdash; the split reality of retinal migraine">
+        <img src="images/retinal_migraine_eye_darkness.webp" alt="A close-up of a human face in near-darkness &mdash; one eye open and luminous, the other shrouded in a slow tide of encroaching darkness &mdash; the split reality of retinal migraine" width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">Understanding</span>
             <h1>Blind in One Eye</h1>
@@ -316,7 +343,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/retinal_migraine_aura_vs_retinal.webp" alt="Anatomical comparison diagram: migraine with aura starts in the brain and affects both eyes with zigzag patterns, while retinal migraine starts in the eye with constricted blood vessels and affects only one eye" loading="lazy">
+                <img src="images/retinal_migraine_aura_vs_retinal.webp" alt="Anatomical comparison diagram: migraine with aura starts in the brain and affects both eyes with zigzag patterns, while retinal migraine starts in the eye with constricted blood vessels and affects only one eye" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>The critical distinction: aura originates in the brain&rsquo;s visual cortex and produces zigzag patterns in both eyes. Retinal migraine originates in the eye&rsquo;s blood vessels and causes vision loss in one eye&nbsp;only&nbsp;[1]&nbsp;[2]&nbsp;[5]</figcaption>
             </figure>
 
@@ -372,7 +399,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/retinal_migraine_cover_test.webp" alt="Three-panel instructional diagram showing the 3-second cover test: Step 1 cover good eye to test affected eye, Step 2 cover affected eye to confirm normal vision in other eye, Step 3 close both eyes to distinguish retinal migraine from aura" loading="lazy">
+                <img src="images/retinal_migraine_cover_test.webp" alt="Three-panel instructional diagram showing the 3-second cover test: Step 1 cover good eye to test affected eye, Step 2 cover affected eye to confirm normal vision in other eye, Step 3 close both eyes to distinguish retinal migraine from aura" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>The 3-second cover test: the single most useful piece of diagnostic information you can give your doctor during a visual&nbsp;episode&nbsp;[2]&nbsp;[7]&nbsp;[21]</figcaption>
             </figure>
 
@@ -532,7 +559,7 @@
 
             <div id="about-author" class="article-footer">
                 <div class="author-card">
-                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

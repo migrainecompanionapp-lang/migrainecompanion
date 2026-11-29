@@ -57,6 +57,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root { --lavender: #8b7aa8; --gold: #C5A059; --antique-gold: #D5B069; --bg: #0d0d0d; --text: #d0d0d0; --text-light: #a0a0a0; --text-dark: #888; }
         body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; }
@@ -154,6 +155,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Smell of Danger: When Perfume Becomes a Weapon",
+            "item": "https://mi-companion.com/article-osmophobia.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="understanding">
     <header>
@@ -164,7 +191,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/hero-osmophobia.webp" alt="A woman in a dimly lit subway car pressing her hand over her nose as a cloud of luminous perfume particles drifts toward her, transitioning from warm gold to sharp violet">
+            <img src="images/hero-osmophobia.webp" alt="A woman in a dimly lit subway car pressing her hand over her nose as a cloud of luminous perfume particles drifts toward her, transitioning from warm gold to sharp violet" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Understanding</span>
                 <h1>The Smell of Danger</h1>
@@ -208,7 +235,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/two-nerves-one-nose.webp" alt="Medical illustration showing cross-section of the nasal cavity with olfactory nerve fibers in teal and trigeminal nerve branches in amber intertwining at the olfactory bulb, with CGRP release highlighted in magenta">
+                    <img src="images/two-nerves-one-nose.webp" alt="Medical illustration showing cross-section of the nasal cavity with olfactory nerve fibers in teal and trigeminal nerve branches in amber intertwining at the olfactory bulb, with CGRP release highlighted in magenta" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Two Nerves, One Nose &mdash; Olfactory fibers (teal) and trigeminal branches V1/V2 (amber) intertwine at the olfactory bulb. CGRP release (magenta) at the junction links smell directly to the migraine pain pathway.</figcaption>
                 </figure>
 
@@ -292,7 +319,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/olfactory-training.webp" alt="A young woman sitting at a wooden table in soft morning light, eyes gently closed, holding a small brown glass vial near her nose, with three open vials labeled rose, lemon, and clove on the table beside a notebook">
+                    <img src="images/olfactory-training.webp" alt="A young woman sitting at a wooden table in soft morning light, eyes gently closed, holding a small brown glass vial near her nose, with three open vials labeled rose, lemon, and clove on the table beside a notebook" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Fighting Back with Flowers &mdash; Olfactory training: three pleasant scents, twice daily, ten seconds each. Three months. No side effects. The simplest interventions carry the deepest science.</figcaption>
                 </figure>
 
@@ -419,7 +446,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

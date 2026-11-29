@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -239,6 +240,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The McMigraine Phenomenon: What to Eat When an Attack Hits",
+            "item": "https://mi-companion.com/article-mcmigraine-phenomenon.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -249,7 +276,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/mcmigraine_drive_thru_night.webp" alt="Atmospheric illustration of a person sitting alone in a parked car at night, illuminated by the warm glow of a fast-food drive-thru window, with fries and a fountain drink on the passenger seat — representing the universal migraine craving moment">
+            <img src="images/mcmigraine_drive_thru_night.webp" alt="Atmospheric illustration of a person sitting alone in a parked car at night, illuminated by the warm glow of a fast-food drive-thru window, with fries and a fountain drink on the passenger seat — representing the universal migraine craving moment" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Tips</span>
                 <h1>The McMigraine Phenomenon: What to Eat When an Attack Hits</h1>
@@ -309,7 +336,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/mcmigraine_craving_reversal_timeline.webp" alt="Infographic showing two timelines — the myth (you eat chocolate, migraine hits, you blame chocolate) versus the science (hypothalamus activates during prodrome, brain generates craving, you eat chocolate, headache follows as part of the same attack already in progress). Key insight: the craving didn't cause the migraine, the migraine caused the craving." loading="lazy">
+                    <img src="images/mcmigraine_craving_reversal_timeline.webp" alt="Infographic showing two timelines — the myth (you eat chocolate, migraine hits, you blame chocolate) versus the science (hypothalamus activates during prodrome, brain generates craving, you eat chocolate, headache follows as part of the same attack already in progress). Key insight: the craving didn't cause the migraine, the migraine caused the craving." width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The craving didn&rsquo;t cause the migraine. The migraine caused the craving. PET imaging shows hypothalamus activation hours before headache onset, driving food cravings as a prodromal symptom. Sources: Maniyar et al., Brain, 2014; ICHD-3 prodrome criteria.</figcaption>
                 </figure>
 
@@ -378,7 +405,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/mcmigraine_smarter_swap_comparison.webp" alt="Side-by-side comparison infographic: The McMigraine (Coke + fries) versus The Smarter Version (green tea, electrolyte water, banana + crackers, sparkling water with lemon). Four rows showing the same biochemical mechanism — caffeine, sodium, glucose, CO2 — delivered through healthier alternatives. Same chemistry, fewer regrets." loading="lazy">
+                    <img src="images/mcmigraine_smarter_swap_comparison.webp" alt="Side-by-side comparison infographic: The McMigraine (Coke + fries) versus The Smarter Version (green tea, electrolyte water, banana + crackers, sparkling water with lemon). Four rows showing the same biochemical mechanism — caffeine, sodium, glucose, CO2 — delivered through healthier alternatives. Same chemistry, fewer regrets." width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Same chemistry. Fewer regrets. Each component of the McMigraine maps to a healthier alternative that delivers the identical active compound: caffeine, sodium, glucose, and carbonation. Sources: Derry et al., Cochrane, 2014; Delgado-L&oacute;pez et al., Cephalalgia, 2021.</figcaption>
                 </figure>
 
@@ -456,7 +483,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

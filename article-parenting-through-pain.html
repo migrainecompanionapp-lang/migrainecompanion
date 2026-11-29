@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -331,6 +332,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Parenting Through the Pain: When Mom or Dad Can't Get Out of Bed",
+            "item": "https://mi-companion.com/article-parenting-through-pain.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -342,7 +369,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/parenting_door_cereal.webp" alt="A small child in pajamas stands at a slightly open bedroom door holding a bowl of cereal, warm hallway light behind them, a parent's silhouette visible in the dark room beyond">
+            <img src="images/parenting_door_cereal.webp" alt="A small child in pajamas stands at a slightly open bedroom door holding a bowl of cereal, warm hallway light behind them, a parent's silhouette visible in the dark room beyond" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Personal Story</span>
                 <h1>Parenting Through the Pain: When Mom or Dad Can&rsquo;t Get Out of Bed</h1>
@@ -417,7 +444,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/parenting_two_rooms_silence_vs_naming.webp" alt="Split illustration showing two rooms in a child's imagination: left side shows fear and an unnamed dark shape, right side shows understanding with a named friendly monster and a clear plan">
+                    <img src="images/parenting_two_rooms_silence_vs_naming.webp" alt="Split illustration showing two rooms in a child's imagination: left side shows fear and an unnamed dark shape, right side shows understanding with a named friendly monster and a clear plan" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Silence breeds fear; naming breeds calm. What children imagine when illness goes unnamed (left) vs. when it is explained&nbsp;[9].</figcaption>
                 </figure>
 
@@ -472,7 +499,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/parenting_self_compassion_pause_hands.webp" alt="A pair of adult hands resting open in soft lamplight, holding three small glowing objects — a warm ember, a constellation of dots, and a soft green bloom — representing the three steps of the self-compassion pause">
+                    <img src="images/parenting_self_compassion_pause_hands.webp" alt="A pair of adult hands resting open in soft lamplight, holding three small glowing objects — a warm ember, a constellation of dots, and a soft green bloom — representing the three steps of the self-compassion pause" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Three acts of grace held in two hands: acknowledge the pain, acknowledge common humanity, be kind to yourself&nbsp;[3]&nbsp;[14].</figcaption>
                 </figure>
 
@@ -569,7 +596,7 @@
                 <!-- FOOTER -->
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

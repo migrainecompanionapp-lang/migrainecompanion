@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -192,6 +193,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Climate Migraine: How a Warming Planet Is Changing Your Brain",
+            "item": "https://mi-companion.com/article-climate-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -202,7 +229,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/climate_migraine_hero.webp" alt="Illustration of a city skyline dissolving into heat haze and smog, with a thermometer rising from the urban landscape — its mercury column glowing amber-orange as it climbs through polluted air">
+            <img src="images/climate_migraine_hero.webp" alt="Illustration of a city skyline dissolving into heat haze and smog, with a thermometer rising from the urban landscape — its mercury column glowing amber-orange as it climbs through polluted air" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Triggers</span>
                 <h1>The Climate Migraine: How a Warming Planet Is Changing Your Brain</h1>
@@ -276,7 +303,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/climate_trigger_stack.webp" alt="The Trigger Stack infographic — four climate triggers (Heat, Air Pollution, Barometric Pressure Drop, Dehydration) converging on a central brain profile from four directions, with a threshold meter below showing progressive lowering and an 18% synergy callout" loading="lazy">
+                    <img src="images/climate_trigger_stack.webp" alt="The Trigger Stack infographic — four climate triggers (Heat, Air Pollution, Barometric Pressure Drop, Dehydration) converging on a central brain profile from four directions, with a threshold meter below showing progressive lowering and an 18% synergy callout" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Trigger Stack &mdash; climate delivers four triggers simultaneously. Each one lowers the migraine threshold. The last one tips you over. Heat + pollution synergy: 18% increased risk vs. ~2% from pollution alone on cooler days. [1, 9, 11, 12]</figcaption>
                 </figure>
 
@@ -314,7 +341,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/climate_wildfire_smoke.webp" alt="Illustration of a person standing at a window looking out at a landscape covered in wildfire smoke haze — amber-brown sky with a dim sun, while inside the room a HEPA air purifier glows with a green indicator light and a glass of water sits on a nearby table" loading="lazy">
+                    <img src="images/climate_wildfire_smoke.webp" alt="Illustration of a person standing at a window looking out at a landscape covered in wildfire smoke haze — amber-brown sky with a dim sun, while inside the room a HEPA air purifier glows with a green indicator light and a glass of water sits on a nearby table" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>When wildfire season becomes migraine season &mdash; the barrier between filtered indoor air and toxic outdoor air. Wildfire PM2.5 associated with 17% increase in headache ER visits per 10 &mu;g/m&sup3;. [13]</figcaption>
                 </figure>
 
@@ -373,7 +400,7 @@
                 </div>
 
                 <figure class="article-image">
-                    <img src="images/climate_defense_table.webp" alt="Illustration of a calm preparation scene viewed from above — a desk with an open headache diary tracking weather data, a phone showing AQI 145 and 32°C, a glass of water with lemon, a HEPA air purifier, medication blister pack, cooling towel, and a small plant" loading="lazy">
+                    <img src="images/climate_defense_table.webp" alt="Illustration of a calm preparation scene viewed from above — a desk with an open headache diary tracking weather data, a phone showing AQI 145 and 32°C, a glass of water with lemon, a HEPA air purifier, medication blister pack, cooling towel, and a small plant" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Climate Defense Kit &mdash; everyday tools of climate-migraine defense. A headache diary tracking weather data, air quality monitoring, hydration, preventive medication, and air filtration. You have more control than you think.</figcaption>
                 </figure>
 
@@ -439,7 +466,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -225,6 +226,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Writing the Letter You'll Never Send: A Narrative Therapy Exercise",
+            "item": "https://mi-companion.com/article-letter-writing-narrative-therapy.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -237,7 +264,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/letter_writing_hero.webp" alt="A person seated at a writing desk by candlelight, pen in hand over an open notebook — the warm amber glow of the candle against deep indigo darkness, representing the private courage of therapeutic letter writing">
+        <img src="images/letter_writing_hero.webp" alt="A person seated at a writing desk by candlelight, pen in hand over an open notebook — the warm amber glow of the candle against deep indigo darkness, representing the private courage of therapeutic letter writing" width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">Narrative Therapy</span>
             <h1>Writing the Letter You&rsquo;ll Never Send</h1>
@@ -298,7 +325,7 @@
 
             <section class="article-section">
                 <aside class="book-plug" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:38px 0;padding:22px 24px;background:rgba(197,160,89,0.06);border:1px solid rgba(197,160,89,0.28);border-radius:14px;">
-<a href="https://www.amazon.com/dp/B0H6XQ58WP" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-that-rewrote-you.webp" alt="The Migraine That Rewrote You — book cover" width="1600" height="2560" loading="lazy" decoding="async" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;"></a>
+<a href="https://www.amazon.com/dp/B0H6XQ58WP" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-that-rewrote-you.webp" alt="The Migraine That Rewrote You — book cover" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;" width="400" height="640" loading="lazy" decoding="async"></a>
 <div style="flex:1 1 240px;min-width:0;">
 <p style="margin:0 0 6px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#c5a059;">From the Mi bookshelf</p>
 <p style="margin:0 0 6px;font-size:19px;font-weight:600;color:#c9bda8;">The Migraine That Rewrote You</p>
@@ -319,7 +346,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/three_letters_envelopes.webp" alt="Three handwritten envelopes arranged on a dark wooden surface, each unsealed &mdash; one addressed to the migraine, one to the past self, one to the future self &mdash; a dried lavender flower and a green leaf resting beside them">
+                <img src="images/three_letters_envelopes.webp" alt="Three handwritten envelopes arranged on a dark wooden surface, each unsealed &mdash; one addressed to the migraine, one to the past self, one to the future self &mdash; a dried lavender flower and a green leaf resting beside them" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>Three letters, three directions of time. Past. Present. Future. All&nbsp;unsealed.</figcaption>
             </figure>
 
@@ -380,7 +407,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/open_journal_future.webp" alt="An open notebook on a windowsill at dawn &mdash; the left page covered in handwriting, the right page completely blank and luminous with early morning light, representing what has been written and what is still possible">
+                <img src="images/open_journal_future.webp" alt="An open notebook on a windowsill at dawn &mdash; the left page covered in handwriting, the right page completely blank and luminous with early morning light, representing what has been written and what is still possible" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>The left page holds what was. The right page holds what&nbsp;hasn&rsquo;t been written yet. Both matter equally.</figcaption>
             </figure>
 
@@ -486,7 +513,7 @@
             <div id="about-author" class="article-footer">
                 <div class="author-card">
                     <div class="author-avatar">
-                        <img src="images/rustam.webp" alt="Rustam Iuldashov">
+                        <img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async">
                     </div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>

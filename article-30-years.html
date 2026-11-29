@@ -48,6 +48,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         
         :root {
@@ -237,6 +238,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "I Built a Migraine App During 30 Years of Pain (and a War)",
+            "item": "https://mi-companion.com/article-30-years.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="personal-story">
     <header>
@@ -248,7 +275,7 @@
     
     <main>
         <div class="article-hero">
-            <img src="images/article-hero.webp" alt="Mi standing between storm and healing garden">
+            <img src="images/article-hero.webp" alt="Mi standing between storm and healing garden" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Personal Story</span>
                 <h1>I Built a Migraine App During 30 Years of Pain (and a War)</h1>
@@ -280,7 +307,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/article-first-attack.webp" alt="Visual representation of migraine aura and first attack">
+                    <img src="images/article-first-attack.webp" alt="Visual representation of migraine aura and first attack" width="1536" height="1024" loading="lazy" decoding="async">
                 </figure>
 
                 <section class="article-section">
@@ -315,7 +342,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/article-coding.webp" alt="Laptop with code and candles during wartime development">
+                    <img src="images/article-coding.webp" alt="Laptop with code and candles during wartime development" width="1536" height="1024" loading="lazy" decoding="async">
                 </figure>
 
                 <section class="article-section">
@@ -329,7 +356,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/article-companion.webp" alt="Mi and human hand touching in lavender field">
+                    <img src="images/article-companion.webp" alt="Mi and human hand touching in lavender field" width="1536" height="1024" loading="lazy" decoding="async">
                 </figure>
 
                 <div class="separator"></div>
@@ -375,7 +402,7 @@
                 <div class="article-footer">
                     <div class="author-card">
                         <div class="author-avatar">
-                            <img src="images/rustam.webp" alt="Rustam Iuldashov">
+                            <img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async">
                         </div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>

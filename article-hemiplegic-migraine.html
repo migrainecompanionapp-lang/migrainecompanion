@@ -53,6 +53,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -238,6 +239,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Paralysis Fear: Understanding Hemiplegic Migraine",
+            "item": "https://mi-companion.com/article-hemiplegic-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
 
@@ -250,7 +277,7 @@
 
 <main>
     <div class="article-hero">
-        <img src="images/hemiplegic_migraine_hero.webp" alt="A person sitting on the edge of a bed at night &mdash; one hand gripping the bedsheet, the other lying limp at their side &mdash; the quiet, specific asymmetry of hemiplegic migraine">
+        <img src="images/hemiplegic_migraine_hero.webp" alt="A person sitting on the edge of a bed at night &mdash; one hand gripping the bedsheet, the other lying limp at their side &mdash; the quiet, specific asymmetry of hemiplegic migraine" width="1536" height="1024" fetchpriority="high" decoding="async">
         <div class="article-header">
             <span class="article-tag">Understanding</span>
             <h1>The Paralysis Fear</h1>
@@ -346,7 +373,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/hemiplegic_migraine_emergency_card.webp" alt="A hand extending a laminated emergency care card toward the viewer &mdash; a prepared document that speaks when hemiplegic migraine steals your voice" loading="lazy">
+                <img src="images/hemiplegic_migraine_emergency_card.webp" alt="A hand extending a laminated emergency care card toward the viewer &mdash; a prepared document that speaks when hemiplegic migraine steals your voice" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>The emergency care card: your most powerful tool when hemiplegic migraine takes your ability to communicate. Build it now, while your brain is&nbsp;clear&nbsp;[13]</figcaption>
             </figure>
 
@@ -462,7 +489,7 @@
             </section>
 
             <figure class="article-image">
-                <img src="images/hemiplegic_migraine_caregiver_plan.webp" alt="Two people sitting together on a couch at night &mdash; one leaning against the other, one arm limp &mdash; the partner calmly holding the flare-up plan document, a lamp casting warm light around them" loading="lazy">
+                <img src="images/hemiplegic_migraine_caregiver_plan.webp" alt="Two people sitting together on a couch at night &mdash; one leaning against the other, one arm limp &mdash; the partner calmly holding the flare-up plan document, a lamp casting warm light around them" width="1536" height="1024" loading="lazy" decoding="async">
                 <figcaption>When hemiplegic migraine takes your ability to speak, a prepared partner with a written plan becomes the most powerful medicine in the&nbsp;room&nbsp;[23]</figcaption>
             </figure>
 
@@ -576,7 +603,7 @@
 
             <div id="about-author" class="article-footer">
                 <div class="author-card">
-                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                    <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                     <div class="author-info">
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

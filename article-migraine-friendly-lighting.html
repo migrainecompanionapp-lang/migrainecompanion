@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -188,6 +189,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Lighting the Way: Creating a Migraine-Friendly Home",
+            "item": "https://mi-companion.com/article-migraine-friendly-lighting.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="self-care">
     <header>
@@ -198,7 +225,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/hero_quiet_shift.webp" alt="A kitchen at the moment of transition — a hand on the light switch, warm lamps glowing, a green LED strip under the cabinets, a glass of water catching amber light">
+            <img src="images/hero_quiet_shift.webp" alt="A kitchen at the moment of transition — a hand on the light switch, warm lamps glowing, a green LED strip under the cabinets, a glass of water catching amber light" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Self-Care</span>
                 <h1>Lighting the Way: Creating a Migraine-Friendly Home</h1>
@@ -261,7 +288,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/pain_highway.webp" alt="The Pain Highway — how light reaches your brain's pain centers through ipRGC cells, bypassing vision, converging with pain signals at the posterior thalamus" loading="lazy">
+                    <img src="images/pain_highway.webp" alt="The Pain Highway — how light reaches your brain's pain centers through ipRGC cells, bypassing vision, converging with pain signals at the posterior thalamus" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Pain Highway &mdash; how light reaches your brain&rsquo;s pain centers without using vision. ipRGC signals converge with pain signals at the posterior thalamus. [1, 3, 4]</figcaption>
                 </figure>
 
@@ -284,7 +311,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/spectrum_truth.webp" alt="The Spectrum Truth — chart showing ~80% of migraine patients report worsened pain from blue, white, amber and red light, while green light (530 nm) reduces pain by approximately 20%" loading="lazy">
+                    <img src="images/spectrum_truth.webp" alt="The Spectrum Truth — chart showing ~80% of migraine patients report worsened pain from blue, white, amber and red light, while green light (530 nm) reduces pain by approximately 20%" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Spectrum Truth &mdash; what 69 migraine patients experienced when exposed to each color of light during an attack. Data: Noseda, Burstein et al., Brain, 2016. [5]</figcaption>
                 </figure>
 
@@ -307,7 +334,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/invisible_flicker.webp" alt="The Invisible Flicker — side-by-side comparison showing what your eyes see versus what your phone camera reveals about LED flicker through slow-motion video" loading="lazy">
+                    <img src="images/invisible_flicker.webp" alt="The Invisible Flicker — side-by-side comparison showing what your eyes see versus what your phone camera reveals about LED flicker through slow-motion video" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Invisible Flicker &mdash; most LED bulbs flicker invisibly. Your phone&rsquo;s slow-motion camera reveals what your migraine brain already detects. [9, 11]</figcaption>
                 </figure>
 
@@ -357,7 +384,7 @@
                 </div>
 
                 <figure class="article-image">
-                    <img src="images/kelvin_guide.webp" alt="The Kelvin Guide for Migraine — color temperature scale from 2000K to 6500K with safe, caution, and avoid zones for migraine-sensitive households" loading="lazy">
+                    <img src="images/kelvin_guide.webp" alt="The Kelvin Guide for Migraine — color temperature scale from 2000K to 6500K with safe, caution, and avoid zones for migraine-sensitive households" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Kelvin Guide for Migraine &mdash; save this, take it when you shop for light bulbs. [14]</figcaption>
                 </figure>
 
@@ -377,7 +404,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/before_after_kitchen.webp" alt="The Same Kitchen, Different Light, Different Brain — split-screen showing migraine-hostile lighting versus migraine-friendly lighting with comparison metrics" loading="lazy">
+                    <img src="images/before_after_kitchen.webp" alt="The Same Kitchen, Different Light, Different Brain — split-screen showing migraine-hostile lighting versus migraine-friendly lighting with comparison metrics" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Same Kitchen. Different Light. Different Brain. &mdash; every factor on the left is fixable. Every change on the right is backed by evidence.</figcaption>
                 </figure>
 
@@ -433,7 +460,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

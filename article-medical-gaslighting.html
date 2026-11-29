@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -275,6 +276,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Medical Gaslighting: When \"Just a Headache\" Becomes Medical Trauma",
+            "item": "https://mi-companion.com/article-medical-gaslighting.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -286,7 +313,7 @@
 
     <main>
         <div class="article-hero">
-            <img src="images/gaslighting_closed_door.webp" alt="Atmospheric illustration of a patient sitting alone on a clinical examination table in a sparse medical room — the doctor has just left, the door is mid-close in the background, and a prepared symptom list lies fallen on the floor">
+            <img src="images/gaslighting_closed_door.webp" alt="Atmospheric illustration of a patient sitting alone on a clinical examination table in a sparse medical room — the doctor has just left, the door is mid-close in the background, and a prepared symptom list lies fallen on the floor" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Tips</span>
                 <h1>Medical Gaslighting: When &ldquo;It&rsquo;s Just a Headache&rdquo; Becomes Medical Trauma</h1>
@@ -375,7 +402,7 @@
 
                     <!-- INLINE IMAGE 1 -->
                     <figure class="article-image">
-                        <img src="images/gaslighting_two_corridors.webp" alt="Split illustration showing two identical hospital corridors — the left bathed in warm amber light with a patient being guided forward, the right in cold blue light with a patient still waiting alone — identical clock faces on each wall showing 49 minutes and 65 minutes respectively" loading="lazy">
+                        <img src="images/gaslighting_two_corridors.webp" alt="Split illustration showing two identical hospital corridors — the left bathed in warm amber light with a patient being guided forward, the right in cold blue light with a patient still waiting alone — identical clock faces on each wall showing 49 minutes and 65 minutes respectively" width="1536" height="1024" loading="lazy" decoding="async">
                         <figcaption>Two corridors. Same pain level. Same hospital. The only difference: which body you arrived in. Women wait an average of 16 minutes longer for pain relief; Black patients are 22% less likely to receive any analgesic. Sources: Chen et&nbsp;al., <em>Academic Emergency Medicine</em> 2008; AAMC&nbsp;20-year meta-analysis; Ruben et&nbsp;al., <em>Journal of Pain</em> 2024.</figcaption>
                     </figure>
 
@@ -510,7 +537,7 @@
 
                     <!-- INLINE IMAGE 2 -->
                     <figure class="article-image">
-                        <img src="images/gaslighting_open_notebook.webp" alt="Illustration of a patient standing upright in a clinical room, spine straight, holding an open symptom diary forward toward an off-frame physician whose hands are visible on the far side of the desk, one hand lifting slightly in reconsideration — the door behind the patient is now fully open, warm light flooding through" loading="lazy">
+                        <img src="images/gaslighting_open_notebook.webp" alt="Illustration of a patient standing upright in a clinical room, spine straight, holding an open symptom diary forward toward an off-frame physician whose hands are visible on the far side of the desk, one hand lifting slightly in reconsideration — the door behind the patient is now fully open, warm light flooding through" width="1536" height="1024" loading="lazy" decoding="async">
                         <figcaption>The same room. The same person. Everything different because of what they chose to hold in their hand. A documented symptom diary is evidence &mdash; and evidence changes the power dynamic of the consultation. Source: American Migraine Foundation, 2025 <sup>[13]</sup>.</figcaption>
                     </figure>
 
@@ -611,7 +638,7 @@
                 <!-- AUTHOR + EDITORIAL + CTA -->
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

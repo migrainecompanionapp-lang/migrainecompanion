@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -237,6 +238,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Jaw You Clench at Night: TMJ, Bruxism, and the Migraine Connection",
+            "item": "https://mi-companion.com/article-tmj-bruxism-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -247,7 +274,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/tmj_night_shift_hero.webp" alt="Person sleeping on their side in a dark bedroom, jaw visibly clenched with a warm amber glow at the masseter muscle, three luminous neural pathways rising from the jaw toward the forehead — V1 migraine zone in lavender, V2 cheek and teeth in teal, V3 jaw in green — revealing the hidden conversation between bruxism and migraine">
+            <img src="images/tmj_night_shift_hero.webp" alt="Person sleeping on their side in a dark bedroom, jaw visibly clenched with a warm amber glow at the masseter muscle, three luminous neural pathways rising from the jaw toward the forehead — V1 migraine zone in lavender, V2 cheek and teeth in teal, V3 jaw in green — revealing the hidden conversation between bruxism and migraine" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Understanding</span>
                 <h1>The Jaw You Clench at Night</h1>
@@ -312,7 +339,7 @@
                     <p>Scientists call this cross-excitation. It helps explain something clinicians have long observed: many migraine patients feel pain in their jaw, teeth, or cheeks during an attack. And many TMD patients develop headaches that look and feel exactly like migraine.<sup>[4][7]</sup> The two conditions are wired into the same neural circuit.</p>
 
                     <figure class="article-image">
-                        <img src="images/tmj_switchboard_trigeminal.webp" alt="Scientific infographic showing the trigeminal ganglion as a telephone switchboard — green nerve impulses enter from V3 jaw branch, pass through the central relay hub where CGRP is released, and exit as lavender signals toward V1 migraine zone and teal signals toward V2 cheek branch, demonstrating cross-excitation" loading="lazy">
+                        <img src="images/tmj_switchboard_trigeminal.webp" alt="Scientific infographic showing the trigeminal ganglion as a telephone switchboard — green nerve impulses enter from V3 jaw branch, pass through the central relay hub where CGRP is released, and exit as lavender signals toward V1 migraine zone and teal signals toward V2 cheek branch, demonstrating cross-excitation" width="1536" height="1024" loading="lazy" decoding="async">
                         <figcaption>The Switchboard: How your jaw talks to your migraine through one shared relay station. When V3 fires from bruxism, CGRP-mediated cross-excitation carries the signal to V1 — the migraine branch. [6]</figcaption>
                     </figure>
                 </section>
@@ -458,7 +485,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> — 30 years living with migraine. I&rsquo;ve spent decades waking up with headaches and blaming the pillow — until a dentist pointed to my jaw. That discovery changed how I understand my migraine, and it&rsquo;s why I wrote this article. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

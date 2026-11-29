@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -228,6 +229,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The 15-Day Line: When Episodic Becomes Chronic",
+            "item": "https://mi-companion.com/article-chronic-migraine-15-day-line.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="understanding">
     <header>
@@ -238,7 +265,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/chronic_15day_line.webp" alt="A person standing at the threshold between episodic and chronic migraine — a luminous path with day-count markers, green landscape on the episodic side and lavender fog on the chronic side">
+            <img src="images/chronic_15day_line.webp" alt="A person standing at the threshold between episodic and chronic migraine — a luminous path with day-count markers, green landscape on the episodic side and lavender fog on the chronic side" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Understanding</span>
                 <h1>The 15-Day Line: When Episodic Becomes Chronic</h1>
@@ -314,7 +341,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/chronic_volume_knob.webp" alt="Infographic showing the Volume Knob metaphor for central sensitization — episodic migraine resets between attacks while chronic migraine stays locked at high sensitivity, with PAG, CGRP, and trigeminal threshold mechanisms labeled" loading="lazy">
+                    <img src="images/chronic_volume_knob.webp" alt="Infographic showing the Volume Knob metaphor for central sensitization — episodic migraine resets between attacks while chronic migraine stays locked at high sensitivity, with PAG, CGRP, and trigeminal threshold mechanisms labeled" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Volume Knob: In chronic migraine, the brain&rsquo;s pain-processing system becomes &ldquo;stuck at maximum&rdquo; &mdash; the PAG weakens, CGRP stays elevated, and the trigeminal threshold drops. [5, 7, 9]</figcaption>
                 </figure>
 
@@ -374,7 +401,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/chronic_bridge_back.webp" alt="Illustration of a person walking across a bridge from chronic (22 days) to episodic (12 days) migraine — each bridge block labeled with an evidence-based treatment step: medication audit, preventive therapy, treat depression and anxiety, restore sleep, daily tracking, protect the wins" loading="lazy">
+                    <img src="images/chronic_bridge_back.webp" alt="Illustration of a person walking across a bridge from chronic (22 days) to episodic (12 days) migraine — each bridge block labeled with an evidence-based treatment step: medication audit, preventive therapy, treat depression and anxiety, restore sleep, daily tracking, protect the wins" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Bridge Back: Each block is a treatment. Each step is evidence. The path from chronic to episodic is built from specific, actionable interventions. [13, 17, 19, 26, 28]</figcaption>
                 </figure>
 
@@ -448,7 +475,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

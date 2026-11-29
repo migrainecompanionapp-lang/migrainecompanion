@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -236,6 +237,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Building Your Migraine Team: Beyond the Neurologist",
+            "item": "https://mi-companion.com/article-building-migraine-team.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -246,7 +273,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/migraine_team_table.webp" alt="Atmospheric illustration of a person sitting at a round table with an open notebook, surrounded by five distinct empty chairs — each representing a different healthcare specialist waiting to join the migraine care team">
+            <img src="images/migraine_team_table.webp" alt="Atmospheric illustration of a person sitting at a round table with an open notebook, surrounded by five distinct empty chairs — each representing a different healthcare specialist waiting to join the migraine care team" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Tips</span>
                 <h1>Building Your Migraine Team: Beyond the Neurologist</h1>
@@ -304,7 +331,7 @@
 
                 <section class="article-section">
                     <aside class="book-plug" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:38px 0;padding:22px 24px;background:rgba(197,160,89,0.06);border:1px solid rgba(197,160,89,0.28);border-radius:14px;">
-<a href="https://www.amazon.com/dp/B0GSXTZN2Q" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-pocket-guide.webp" alt="The Migraine Pocket Guide — book cover" width="1600" height="2560" loading="lazy" decoding="async" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;"></a>
+<a href="https://www.amazon.com/dp/B0GSXTZN2Q" target="_blank" rel="noopener" style="flex:0 0 auto;"><img src="images/book-pocket-guide.webp" alt="The Migraine Pocket Guide — book cover" style="width:96px;height:auto;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.45);display:block;" width="400" height="640" loading="lazy" decoding="async"></a>
 <div style="flex:1 1 240px;min-width:0;">
 <p style="margin:0 0 6px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#c5a059;">From the Mi bookshelf</p>
 <p style="margin:0 0 6px;font-size:19px;font-weight:600;color:#c9bda8;">The Migraine Pocket Guide</p>
@@ -339,7 +366,7 @@
                 </div>
 
                 <figure class="article-image">
-                    <img src="images/migraine_team_listening.webp" alt="Atmospheric illustration of two people in a warm, intimate conversation — one listening intently, the other speaking with visible relief — representing the moment when a migraine patient finally finds a provider who truly hears them" loading="lazy">
+                    <img src="images/migraine_team_listening.webp" alt="Atmospheric illustration of two people in a warm, intimate conversation — one listening intently, the other speaking with visible relief — representing the moment when a migraine patient finally finds a provider who truly hears them" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The moment everything changes: a provider who listens, asks the right questions, and builds a plan with you &mdash; not for you. Finding the right specialist transforms migraine care from trial-and-error to targeted strategy.</figcaption>
                 </figure>
 
@@ -434,7 +461,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

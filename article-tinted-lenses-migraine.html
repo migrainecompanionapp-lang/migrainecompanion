@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         :root {
@@ -234,6 +235,32 @@
     </style>
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Rose-Colored (or Green) Glasses: Do Tinted Lenses Actually Help?",
+            "item": "https://mi-companion.com/article-tinted-lenses-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body>
     <header>
@@ -244,7 +271,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/tinted_lenses_spectrum.webp" alt="Atmospheric illustration of two pairs of precision-tinted glasses resting on a dark surface &mdash; one with a rose FL-41 tint and one with a neutral gray-green Avulux tint &mdash; with a beam of light passing through each, splitting into different filtered wavelength patterns on the surface beyond">
+            <img src="images/tinted_lenses_spectrum.webp" alt="Atmospheric illustration of two pairs of precision-tinted glasses resting on a dark surface &mdash; one with a rose FL-41 tint and one with a neutral gray-green Avulux tint &mdash; with a beam of light passing through each, splitting into different filtered wavelength patterns on the surface beyond" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Tips</span>
                 <h1>Rose-Colored (or Green) Glasses: Do Tinted Lenses Actually Help?</h1>
@@ -306,7 +333,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/tinted_lenses_wavelength_map.webp" alt="Infographic showing the visible light spectrum mapped against migraine pain pathways &mdash; blue zone (480 nm peak ipRGC activation), green zone (Noseda 2016: reduced pain ~20%), and amber-red zone (second ipRGC peak ~590 nm) &mdash; with comparison bars showing what FL-41, Avulux, and generic blue blockers each filter" loading="lazy">
+                    <img src="images/tinted_lenses_wavelength_map.webp" alt="Infographic showing the visible light spectrum mapped against migraine pain pathways &mdash; blue zone (480 nm peak ipRGC activation), green zone (Noseda 2016: reduced pain ~20%), and amber-red zone (second ipRGC peak ~590 nm) &mdash; with comparison bars showing what FL-41, Avulux, and generic blue blockers each filter" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The wavelength map: what your migraine brain sees. FL-41 blocks blue-green but also blocks soothing green light. Avulux targets blue + amber while transmitting 70% green. Generic blue blockers miss the critical 480 nm peak entirely. Sources: Noseda et al., Brain, 2016; Katz &amp; Digre, Survey of Ophthalmology,&nbsp;2016.</figcaption>
                 </figure>
 
@@ -461,7 +488,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>

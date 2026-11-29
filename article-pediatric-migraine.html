@@ -56,6 +56,7 @@
     }
     </script>
     <style>
+        img { height: auto; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --bg: #0d0d0d;
@@ -188,6 +189,32 @@
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
 <style>@media (max-width: 600px){.header-content{padding:0 16px}.header-nav-links{gap:10px}.ask-mi-link,.back-link{font-size:0.78rem;gap:4px;white-space:nowrap}.logo{font-size:1.05rem;white-space:nowrap}}</style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://mi-companion.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://mi-companion.com/blog.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Little Heads, Big Pain: When Migraine Starts in Childhood",
+            "item": "https://mi-companion.com/article-pediatric-migraine.html"
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="understanding">
     <header>
@@ -198,7 +225,7 @@
     </header>
     <main>
         <div class="article-hero">
-            <img src="images/pediatric-migraine-hero.webp" alt="A child lying curled on a bathroom floor in the dark, a parent's silhouette standing in the doorway — a quiet moment of invisible pain">
+            <img src="images/pediatric-migraine-hero.webp" alt="A child lying curled on a bathroom floor in the dark, a parent's silhouette standing in the doorway — a quiet moment of invisible pain" width="1536" height="1024" fetchpriority="high" decoding="async">
             <div class="article-header">
                 <span class="article-tag">Understanding</span>
                 <h1>Little Heads, Big Pain: When Migraine Starts in Childhood</h1>
@@ -282,7 +309,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/three-faces-same-storm.webp" alt="Three Faces of the Same Storm — developmental timeline showing how cyclic vomiting (0–3 years), abdominal migraine (4–9 years), and migraine headache (10+ years) are three age-dependent phases of the same disorder" loading="lazy">
+                    <img src="images/three-faces-same-storm.webp" alt="Three Faces of the Same Storm — developmental timeline showing how cyclic vomiting (0–3 years), abdominal migraine (4–9 years), and migraine headache (10+ years) are three age-dependent phases of the same disorder" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>Three Faces of the Same Storm &mdash; CVS, abdominal migraine, and migraine headache may be one disorder expressed through three ages. 80% of children with CVS simultaneously meet criteria for abdominal migraine. [9, 10, 12]</figcaption>
                 </figure>
 
@@ -313,7 +340,7 @@
                 </section>
 
                 <figure class="article-image">
-                    <img src="images/year-everything-changed.webp" alt="The Year Everything Changed — data visualization comparing the 2017 trial where placebo beat amitriptyline and topiramate, to the 2025 SPACE trial where fremanezumab reduced migraine days by 2.5 vs 1.4 for placebo" loading="lazy">
+                    <img src="images/year-everything-changed.webp" alt="The Year Everything Changed — data visualization comparing the 2017 trial where placebo beat amitriptyline and topiramate, to the 2025 SPACE trial where fremanezumab reduced migraine days by 2.5 vs 1.4 for placebo" width="1536" height="1024" loading="lazy" decoding="async">
                     <figcaption>The Year Everything Changed &mdash; from placebo winning to the first CGRP therapy for children, in 8 years. Powers et al., NEJM 2017 [14]; Hershey et al., NEJM 2025, SPACE Trial [16].</figcaption>
                 </figure>
 
@@ -430,7 +457,7 @@
 
                 <div id="about-author" class="article-footer">
                     <div class="author-card">
-                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov"></div>
+                        <div class="author-avatar"><img src="images/rustam.webp" alt="Rustam Iuldashov" width="200" height="197" loading="lazy" decoding="async"></div>
                         <div class="author-info">
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His experience with migraine began in childhood &mdash; which is why this article is personal. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>
