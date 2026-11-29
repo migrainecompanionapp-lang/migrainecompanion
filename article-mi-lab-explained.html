@@ -430,6 +430,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -526,7 +531,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -546,7 +552,7 @@
 <header>
     <div class="header-content">
         <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
     </div>
 </header>
 
@@ -558,9 +564,9 @@
             <h1>Mi Lab Explained: Your Personal Migraine Laboratory</h1>
             <p class="article-subtitle">Caffeine Profile Quiz. Coffee Shop Card. What&rsquo;s in My Cup. Gentle Exit. Four tools built on the same genetics your doctor probably hasn&rsquo;t mentioned.</p>
             <div class="article-meta">
-                <span>&#x1F4C5; March 2026</span>
-                <span>&#x23F1; 6 min read</span>
-                <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                <span>March 2026</span>
+                <span>6 min read</span>
+                <span>Rustam Iuldashov</span>
             </div>
         </div>
     </div>
@@ -707,11 +713,11 @@
             <div class="separator"></div>
 
             <div class="action-box">
-    <h3>&#x2728; Stop Guessing. Start Measuring.</h3>
+    <h3>Stop Guessing. Start Measuring.</h3>
     <p>Mi Lab is available exclusively inside the Migraine Companion app &mdash; built by someone who has lived with migraine for 30 years and needed these tools to exist.</p>
     <p>Take the Caffeine Profile Quiz today. Find your genetic archetype. Let the algorithm build your personal rulebook.</p>
     <p><strong>Not sure if caffeine is your primary trigger?</strong> Describe your morning routine and attack patterns &mdash; the AI will analyze whether you&rsquo;re showing signs of adenosine rebound before you commit to anything.</p>
-    <a href="https://mi-companion.com/ask-mi.html" class="download-btn" target="_blank" style="margin-top:8px;">&#x2728; Ask Mi About My Caffeine</a>
+    <a href="https://mi-companion.com/ask-mi.html" class="download-btn" target="_blank" style="margin-top:8px;">Ask Mi About My Caffeine</a>
 </div>
 
             <div class="key-takeaways">
@@ -729,7 +735,7 @@
             <div class="separator"></div>
 
             <div class="emergency-box">
-                <h3>&#x1FA7A; Before Changing Your Caffeine Intake</h3>
+                <h3>Before Changing Your Caffeine Intake</h3>
                 <p>If you take triptans, ergotamines, beta-blockers, or any other vasoactive medication, speak with your neurologist or headache specialist before making significant changes to your caffeine habits. Caffeine interacts with several headache medications and can affect their efficacy.</p>
                 <p>Mi Lab tools are behavioral and informational in nature. They do not replace clinical evaluation or a personalized treatment plan.</p>
             </div>
@@ -774,7 +780,7 @@
             </div>
 
             <div class="full-disclaimer" id="medical-disclaimer">
-                <h3>&#x2695;&#xFE0F; Important Medical Disclaimer</h3>
+                <h3>Important Medical Disclaimer</h3>
                 <p>This article is for informational and educational purposes only and does not constitute medical advice, diagnosis, or treatment. The author, Rustam Iuldashov, is not a licensed physician, neurologist, or healthcare professional. He is a patient advocate with 30 years of personal experience living with chronic migraine.</p>
                 <p>All clinical claims in this article are sourced from peer-reviewed research published in indexed medical journals. Study designs and sample sizes are noted where applicable. The behavioral assessments in Mi Lab are not validated clinical diagnostic instruments.</p>
                 <p>Migraine Companion is a self-management tracking tool. It does not diagnose, treat, or prescribe. Always consult a qualified healthcare provider for questions about your individual health, medication interactions, or treatment decisions &mdash; particularly regarding changes to caffeine intake if you have cardiovascular conditions, are pregnant, or take medications that interact with CYP1A2 enzyme activity.</p>
@@ -803,7 +809,7 @@
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. Mi Lab was built to solve the problem he faced personally: no tool existed that treated caffeine as a personalized pharmacological question rather than a generic warning.</p>
                         <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: Rustam is the developer of the Migraine Companion app and all Mi Lab tools described in this article. This article was written to explain the science behind the tools, not to promote features for commercial gain. All scientific claims are independently sourced from peer-reviewed literature. The author has no financial relationships with any pharmaceutical companies, neurologists, or insurance providers.</em></p>
-                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: mi-companion.com/contact &middot; &#x1F310; Website: mi-companion.com</p>
+                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: mi-companion.com/contact &middot; Website: mi-companion.com</p>
                     </div>
                 </div>
 

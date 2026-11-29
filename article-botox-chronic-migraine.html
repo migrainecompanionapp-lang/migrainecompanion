@@ -388,6 +388,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -484,7 +489,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -503,7 +509,7 @@
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
         </div>
     </header>
     <main>
@@ -514,9 +520,9 @@
                 <h1>Needles of Hope: The Truth About Botox for Migraine</h1>
                 <p class="article-subtitle">It&rsquo;s not about wrinkles. Botox for chronic migraine works through a completely different mechanism &mdash; silencing pain signals at their source.</p>
                 <div class="article-meta">
-                    <span>&#x1F4C5; June 2026</span>
-                    <span>&#x23F1; 7 min read</span>
-                    <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                    <span>June 2026</span>
+                    <span>7 min read</span>
+                    <span>Rustam Iuldashov</span>
                 </div>
             </div>
         </div>
@@ -656,7 +662,7 @@
                 </section>
 
                 <div class="emergency-box">
-                    <h3>&#x26A0;&#xFE0F; When to Seek Emergency Help</h3>
+                    <h3>When to Seek Emergency Help</h3>
                     <p>Botox is a preventive treatment &mdash; not rescue therapy. If you experience a sudden, severe headache unlike anything before, especially with neck stiffness, vision changes, confusion, or weakness &mdash; call your local emergency number immediately.</p>
                     <p>This could indicate a different and potentially life-threatening condition. Do not use this article to self-diagnose.</p>
                 </div>
@@ -745,7 +751,7 @@
                 </div>
 
                 <div id="medical-disclaimer" style="background:var(--lavender-soft);border:1px solid var(--lavender-border);border-radius:16px;padding:28px;margin:48px 0;">
-                    <h3 style="font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:16px;">&#x2695;&#xFE0F; Important Medical Disclaimer</h3>
+                    <h3 style="font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:16px;">Important Medical Disclaimer</h3>
                     <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:12px;">This article is for informational and educational purposes only and does not constitute medical advice, diagnosis, or treatment. The author, Rustam Iuldashov, is not a licensed physician, neurologist, or healthcare professional. He is a patient advocate with 30 years of personal experience living with chronic migraine.</p>
                     <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:12px;">All clinical claims in this article are sourced from peer-reviewed research published in indexed medical journals. Study designs and sample sizes are noted where applicable.</p>
                     <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:12px;">Always consult a qualified healthcare provider for questions about your individual health, migraine treatment, or medication decisions.</p>
@@ -792,7 +798,7 @@
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>
                             <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: Rustam is the developer of the Migraine Companion app. This article was written to educate and inform, not to promote the app. All scientific claims are independently sourced from peer-reviewed literature. The author has no financial relationships with Allergan/AbbVie (manufacturer of Botox), any CGRP monoclonal antibody manufacturer, or any pharmaceutical company. No funding was received for this article.</em></p>
-                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: mi-companion.com/contact &middot; &#x1F310; Website: mi-companion.com</p>
+                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: mi-companion.com/contact &middot; Website: mi-companion.com</p>
                         </div>
                     </div>
 

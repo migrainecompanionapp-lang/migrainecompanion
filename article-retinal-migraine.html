@@ -427,6 +427,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -523,7 +528,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -543,7 +549,7 @@
 <header>
     <div class="header-content">
         <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
     </div>
 </header>
 
@@ -555,9 +561,9 @@
             <h1>Blind in One Eye</h1>
             <p class="article-subtitle">Not the zigzag lines. Not the aura. Complete temporary vision loss in one eye. Retinal migraine is different from aura &mdash; and dangerously misunderstood.</p>
             <div class="article-meta">
-                <span>&#x1F4C5; March 2026</span>
-                <span>&#x23F1; 7 min read</span>
-                <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                <span>March 2026</span>
+                <span>7 min read</span>
+                <span>Rustam Iuldashov</span>
             </div>
         </div>
     </div>
@@ -647,7 +653,7 @@
                 <p>That changes everything: how seriously you take it, how aggressively you prevent it, and what medications you absolutely must not use.</p>
 
                 <div class="emergency-box">
-                    <h3>&#x26A0;&#xFE0F; When to Go to the Emergency Room &mdash; Right Now</h3>
+                    <h3>When to Go to the Emergency Room &mdash; Right Now</h3>
                     <p><strong>Call emergency services or go to the ER immediately if you experience:</strong></p>
                     <p><strong>Sudden vision loss in one eye</strong> &mdash; especially if this is the first time. Vision loss you would describe as <strong>darkness or blackness</strong>, not sparkles or zigzags. Vision loss lasting <strong>longer than 60 minutes</strong>. Vision loss with <strong>weakness, numbness, slurred speech, or confusion</strong>. Vision loss with a <strong>new, severe headache</strong> unlike anything you&rsquo;ve experienced before.</p>
                     <p><strong>These symptoms can indicate a stroke, retinal artery occlusion, or retinal detachment &mdash; all of which require emergency treatment to prevent permanent damage.</strong></p>
@@ -700,7 +706,7 @@
                 <p>This is the section that may surprise you &mdash; and possibly save your sight.</p>
 
                 <div class="data-card">
-                    <p><strong style="color:var(--gold);">&#x26D4; CONTRAINDICATED &mdash; Three drug classes to avoid:</strong></p>
+                    <p><strong style="color:var(--gold);">CONTRAINDICATED &mdash; Three drug classes to avoid:</strong></p>
                     <ul>
                         <li><strong>Triptans</strong> (sumatriptan, rizatriptan, zolmitriptan, etc.) &mdash; vasoconstriction risk during retinal vasospasm may worsen&nbsp;ischemia<sup>&nbsp;[5][18]</sup></li>
                         <li><strong>Ergotamines</strong> (ergotamine, dihydroergotamine) &mdash; same vasoconstriction&nbsp;concern<sup>&nbsp;[5]</sup></li>
@@ -712,7 +718,7 @@
                 <p>This is a critical gap in patient awareness. In online migraine communities, patients with confirmed retinal migraine regularly report being prescribed triptans by doctors unfamiliar with the distinction. <strong>If you have retinal migraine &mdash; or suspect you might &mdash; ask your doctor directly about this contraindication before filling any prescription.</strong></p>
 
                 <div class="data-card">
-                    <p><strong style="color:var(--green);">&#x2705; WHAT WORKS INSTEAD:</strong></p>
+                    <p><strong style="color:var(--green);">WHAT WORKS INSTEAD:</strong></p>
                     <ul>
                         <li><strong>Calcium channel blockers</strong> &mdash; particularly <strong>verapamil</strong> and <strong>nifedipine</strong> &mdash; are the first-line preventive, relaxing blood vessel walls and directly counteracting&nbsp;vasospasm<sup>&nbsp;[5][18]</sup></li>
                         <li><strong>Low-dose daily aspirin</strong> &mdash; may help, especially for exercise-triggered&nbsp;episodes<sup>&nbsp;[20]</sup></li>
@@ -816,7 +822,7 @@
             </div>
 
             <div class="full-disclaimer">
-                <h3>&#x2695;&#xFE0F; Important Medical Disclaimer</h3>
+                <h3>Important Medical Disclaimer</h3>
                 <p>This article is for informational and educational purposes only and does not constitute medical advice, diagnosis, or treatment. The author, Rustam Iuldashov, is not a licensed physician, neurologist, ophthalmologist, or healthcare professional. He is a patient advocate with 30 years of personal experience living with chronic migraine.</p>
                 <p>All clinical claims in this article are sourced from peer-reviewed research published in indexed medical journals. Study designs and sample sizes are noted where applicable.</p>
                 <p>Always consult a qualified healthcare provider for questions about your individual health, migraine treatment, medication decisions, or any sudden changes in vision.</p>
@@ -860,7 +866,7 @@
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>
                         <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: Rustam is the developer of the Migraine Companion app mentioned in this article. He has no financial relationships with any pharmaceutical company, medical device manufacturer, or ophthalmological practice. This article was written to educate and inform, not to promote the app. All scientific claims are independently sourced from peer-reviewed literature.</em></p>
-                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: mi-companion.com/contact &middot; &#x1F310; Website: mi-companion.com</p>
+                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: mi-companion.com/contact &middot; Website: mi-companion.com</p>
                     </div>
                 </div>
 

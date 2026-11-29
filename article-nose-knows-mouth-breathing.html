@@ -433,6 +433,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -529,7 +534,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -548,7 +554,7 @@
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
         </div>
     </header>
 
@@ -560,9 +566,9 @@
                 <h1>The Nose Knows: How Mouth Breathing Is Sabotaging Your Migraine Brain</h1>
                 <p class="article-subtitle">Mouth taping went viral on TikTok. The mechanism behind it is real: nitric oxide, vagal tone, sleep architecture, CO2 balance. The surprising connection between how you breathe at night and how your trigeminal nerve fires at dawn.</p>
                 <div class="article-meta">
-                    <span>&#x1F4C5; May 27, 2026</span>
-                    <span>&#x23F1; 6 min read</span>
-                    <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                    <span>May 27, 2026</span>
+                    <span>6 min read</span>
+                    <span>Rustam Iuldashov</span>
                 </div>
             </div>
         </div>
@@ -647,7 +653,7 @@
 
                 <!-- EMERGENCY BOX -->
                 <div class="emergency-box">
-                    <h3>&#x26A0;&#xFE0F; When to see a doctor &mdash; not tape your mouth</h3>
+                    <h3>When to see a doctor &mdash; not tape your mouth</h3>
                     <p>Mouth breathing during sleep can be a symptom of a serious airway problem that no amount of viral lifehacking will fix. Seek prompt medical evaluation &mdash; and skip the tape &mdash; if you experience any of these:</p>
                     <p>&mdash; <strong>Witnessed pauses in breathing, gasping, or choking during sleep</strong> &mdash; classic signs of obstructive sleep apnea, which requires a formal sleep study.<br>
                     &mdash; <strong>Loud, chronic snoring combined with daytime sleepiness or unrefreshing sleep</strong> &mdash; even after 8+ hours in bed.<br>
@@ -764,7 +770,7 @@
 
                 <!-- FULL DISCLAIMER -->
                 <div id="medical-disclaimer" class="full-disclaimer">
-                    <h3>&#x2695;&#xFE0F; Important Medical Disclaimer</h3>
+                    <h3>Important Medical Disclaimer</h3>
                     <p>This article is for informational and educational purposes only and does not constitute medical advice, diagnosis, or treatment. The author, Rustam Iuldashov, is not a licensed physician, neurologist, sleep medicine specialist, otolaryngologist, or healthcare professional. He is a patient advocate with 30 years of personal experience living with chronic migraine.</p>
                     <p>All clinical claims in this article are sourced from peer-reviewed research published in indexed medical journals. Study designs and sample sizes are noted where applicable.</p>
                     <p><strong>Mouth breathing during sleep can be a symptom of obstructive sleep apnea</strong> &mdash; a serious medical condition with significant cardiovascular consequences if left untreated. The 2024 systematic review in <em>PLOS One</em> and multiple recent expert statements have warned that mouth taping can pose a serious risk of asphyxiation in people with nasal obstruction, sleep apnea, GERD, or reflux. <strong>Do not use mouth taping as a self-treatment for snoring, sleep apnea, or any breathing problem without a formal sleep evaluation.</strong> If you experience witnessed apneas, chronic loud snoring, daytime sleepiness, or persistent morning headaches, request a home sleep apnea test or polysomnography from your doctor.</p>
@@ -820,7 +826,7 @@
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). Every framework discussed in this article has been personally tested alongside the peer-reviewed research it cites. He is not a medical professional.</p>
                             <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: Rustam is the developer of the Migraine Companion app mentioned in this article. He has no financial relationships with manufacturers of mouth tape, CPAP devices or sleep apnea diagnostics, breathing or meditation apps, dietary supplements, ENT surgical devices, or any pharmaceutical companies (including makers of the CGRP-targeted migraine medications referenced in this article). All scientific claims are independently sourced from peer-reviewed literature. This article was written to educate and inform, not to promote any commercial product.</em></p>
-                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: hello@mi-companion.com &middot; &#x1F310; Website: mi-companion.com</p>
+                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: hello@mi-companion.com &middot; Website: mi-companion.com</p>
                         </div>
                     </div>
 

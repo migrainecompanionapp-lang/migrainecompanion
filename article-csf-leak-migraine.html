@@ -1011,6 +1011,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -1107,7 +1112,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -1127,7 +1133,7 @@
 <header>
     <div class="header-content">
         <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">← All articles</a></div>
+        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">← All articles</a></div>
     </div>
 </header>
 
@@ -1137,9 +1143,9 @@
         <h1>The Migraine That Wasn't: When a Spinal CSF Leak Is Hiding in Plain Sight</h1>
         <p class="article-subtitle">Worse standing. Better lying down. Years of "treatment-resistant migraine." Spontaneous intracranial hypotension is the diagnosis that takes an average of 13 months — and the one you need to rule out before accepting "chronic."</p>
         <div class="article-meta">
-            <span>📅 May 21, 2026</span>
-            <span>⏱ 6 min read</span>
-            <span>✍️ By Rustam Iuldashov</span>
+            <span>May 21, 2026</span>
+            <span>6 min read</span>
+            <span>By Rustam Iuldashov</span>
         </div>
     </div>
 </section>
@@ -1148,13 +1154,10 @@
     <div class="author-info">By Rustam Iuldashov</div>
     <div class="credentials">30 years living with migraine · Founder, Migraine Companion</div>
     <div class="meta-details">
-        <span>📅 Published May 21, 2026</span>
-        <span>·</span>
-        <span>⏱ 6 min read</span>
-        <span>·</span>
-        <span>🔬 28 peer-reviewed sources</span>
-        <span>·</span>
-        <span>🔄 Last reviewed May 21, 2026</span>
+        <span>Published May 21, 2026</span>
+        <span>6 min read</span>
+        <span>28 peer-reviewed sources</span>
+        <span>Last reviewed May 21, 2026</span>
     </div>
 </div>
 
@@ -1191,7 +1194,7 @@ If you've been told you have "treatment-resistant" or "chronic daily" migraine, 
 <div class="separator"></div>
 
 <div class="emergency-box">
-<h3>⚠️ When to seek urgent medical care</h3>
+<h3>When to seek urgent medical care</h3>
 <p>Untreated SIH can occasionally progress to serious complications including subdural hematoma, cerebral venous thrombosis, and rarely, brain herniation. <strong>Seek emergency care immediately if you experience any of the following:</strong></p>
 <ul>
 <li>Sudden, severe "thunderclap" headache unlike anything before</li>
@@ -1313,7 +1316,7 @@ If you've been told you have "treatment-resistant" or "chronic daily" migraine, 
 
 <div class="container">
 <div id="medical-disclaimer">
-<h3>⚕️ Medical Disclaimer</h3>
+<h3>Medical Disclaimer</h3>
 <p>This article is for educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. The information presented here reflects the current peer-reviewed scientific literature on spontaneous intracranial hypotension as of May 2026, but it does not constitute a clinical recommendation for any individual.</p>
 <p>If you are experiencing chronic, treatment-resistant headaches — particularly with a positional component — please consult a neurologist or headache specialist. Spontaneous intracranial hypotension requires diagnostic imaging, clinical evaluation, and procedural treatment that can only be safely delivered by qualified medical professionals. Do not attempt to self-diagnose based on this article, and do not stop or change any prescribed migraine treatment without speaking to your doctor first. Epidural blood patches and related procedures carry their own risks and must be performed in appropriate medical settings.</p>
 <p>If you experience any of the emergency symptoms listed earlier in this article — thunderclap headache, progressive drowsiness, slurred speech, new weakness, sudden visual changes, seizures, or fever with neck stiffness — seek immediate medical care.</p>
@@ -1375,7 +1378,7 @@ If you've been told you have "treatment-resistant" or "chronic daily" migraine, 
 </div>
 
 <div class="editorial-standards">
-<h3>📚 Editorial Standards · Sources Used in This Article</h3>
+<h3>Editorial Standards · Sources Used in This Article</h3>
 <ul>
 <li><em>New England Journal of Medicine</em> — Schievink review on SIH (2021)</li>
 <li><em>JAMA Neurology</em> — D'Antona meta-analysis of 2,194 SIH cases (2021)</li>
@@ -1403,9 +1406,8 @@ Get it on Google Play
 </a>
 </div>
 <div class="review-dates">
-<span>📅 Last reviewed: May 21, 2026</span>
-<span>·</span>
-<span>🔄 Next scheduled review: November 21, 2026</span>
+<span>Last reviewed: May 21, 2026</span>
+<span>Next scheduled review: November 21, 2026</span>
 </div>
 </div>
 

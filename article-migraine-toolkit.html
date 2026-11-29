@@ -431,6 +431,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -527,7 +532,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -546,7 +552,7 @@
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
         </div>
     </header>
 
@@ -558,9 +564,9 @@
                 <h1>Your Migraine Toolkit: Non-Medication Weapons That Actually Work</h1>
                 <p class="article-subtitle">Migraine caps. Green light lamps. Peppermint oil. Compression bands. A systematic review of what science actually supports &mdash; and what&rsquo;s just marketing.</p>
                 <div class="article-meta">
-                    <span>&#x1F4C5; March 24, 2026</span>
-                    <span>&#x23F1; 7 min read</span>
-                    <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                    <span>March 24, 2026</span>
+                    <span>7 min read</span>
+                    <span>Rustam Iuldashov</span>
                 </div>
             </div>
         </div>
@@ -601,7 +607,7 @@
 
                 <!-- EMERGENCY BOX -->
                 <div class="emergency-box">
-                    <h3>&#x26A0;&#xFE0F; When to Seek Emergency Help</h3>
+                    <h3>When to Seek Emergency Help</h3>
                     <p>The tools in this article are for <strong>known migraine attacks</strong>. If you experience a sudden, severe headache that is unlike any previous migraine &mdash; sometimes described as &ldquo;the worst headache of your life&rdquo; &mdash; seek emergency care immediately. This may be a sign of a serious neurological event such as subarachnoid hemorrhage.</p>
                     <p>Also seek emergency evaluation if your headache is accompanied by: sudden confusion or speech difficulty, vision loss, facial drooping, weakness or numbness on one side of the body, fever with stiff neck, or headache following a head injury.</p>
                     <p>Do not use this article to self-diagnose or to delay evaluation of new or changing headache symptoms. Call your local emergency number immediately.</p>
@@ -779,10 +785,10 @@
 
                 <!-- ASK MI BOX -->
                 <div class="ask-mi-box">
-                    <h3>&#x2728; Build Your Toolkit with Ask Mi</h3>
+                    <h3>Build Your Toolkit with Ask Mi</h3>
                     <p>Not sure whether to invest in a green light lamp or try peppermint oil first? Head over to Ask&nbsp;Mi on our website. Describe your most bothersome symptoms &mdash; severe nausea, intense light sensitivity, attacks that hit at night &mdash; and the AI will recommend a personalized, evidence-based toolkit tailored to your specific migraine profile.</p>
                     <a href="https://mi-companion.com/ask-mi.html" class="ask-mi-btn">
-                        &#x2728; Ask Mi about my toolkit
+                        Ask Mi about my toolkit
                     </a>
                 </div>
 
@@ -841,7 +847,7 @@
 
                 <!-- FULL DISCLAIMER -->
                 <div id="medical-disclaimer" class="full-disclaimer">
-                    <h3>&#x2695;&#xFE0F; Important Medical Disclaimer</h3>
+                    <h3>Important Medical Disclaimer</h3>
                     <p>This article is for informational and educational purposes only and does not constitute medical advice, diagnosis, or treatment. The author, Rustam Iuldashov, is not a licensed physician, neurologist, or healthcare professional. He is a patient advocate with 30 years of personal experience living with chronic migraine.</p>
                     <p>All clinical claims in this article are sourced from peer-reviewed research published in indexed medical journals. Study designs and sample sizes are noted where applicable.</p>
                     <p>Non-medication tools described in this article are intended as adjuncts to &mdash; not replacements for &mdash; evidence-based medical treatment. If you experience a sudden, severe, or unusual headache unlike your typical migraine, seek emergency medical care immediately rather than relying on self-care tools.</p>
@@ -883,7 +889,7 @@
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>
                             <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: Rustam is the developer of the Migraine Companion app and Ask&nbsp;Mi AI advisor mentioned in this article. He has no financial relationships with cold cap manufacturers, green light lamp brands, essential oil companies, Sea-Band, or ginger supplement producers. All scientific claims are independently sourced from peer-reviewed literature. This article was written to educate and inform, not to promote any commercial product.</em></p>
-                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: mi-companion.com/contact &middot; &#x1F310; Website: mi-companion.com</p>
+                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: mi-companion.com/contact &middot; Website: mi-companion.com</p>
                         </div>
                     </div>
 

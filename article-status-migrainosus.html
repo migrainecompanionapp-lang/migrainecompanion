@@ -1056,6 +1056,11 @@ footer {
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -1152,7 +1157,8 @@ footer {
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -1173,7 +1179,7 @@ footer {
 <header>
     <div class="header-inner">
         <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">← Back to Blog</a></div>
+        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">← Back to Blog</a></div>
     </div>
 </header>
 
@@ -1183,7 +1189,7 @@ footer {
         <span class="article-tag">Understanding</span>
         <h1>Status Migrainosus: When the Attack Won't End</h1>
         <p class="subtitle">72 hours. 5 days. Sometimes weeks. The migraine that won't break — and the ER protocol that finally stops it. Why some attacks refuse to end, and what every chronic migraineur needs to know before they need it.</p>
-        <p class="meta">May 21, 2026<span>·</span>⏱ 7 min read<span>·</span>By Rustam Iuldashov</p>
+        <p class="meta">May 21, 2026⏱ 7 min readBy Rustam Iuldashov</p>
     </div>
 </section>
 
@@ -1194,7 +1200,7 @@ footer {
 <div id="article-meta">
     <p class="author-line">Written by <strong>Rustam Iuldashov</strong></p>
     <p class="credential">30 years living with migraine · Founder of Migraine Companion</p>
-    <p class="sources">🔬 28 peer-reviewed sources · Published in <em>Cephalalgia</em>, <em>Neurology</em>, <em>BMJ</em>, <em>Annals of Emergency Medicine</em>, <em>Nature Reviews Neurology</em>, <em>Annals of Neurology</em></p>
+    <p class="sources">28 peer-reviewed sources · Published in <em>Cephalalgia</em>, <em>Neurology</em>, <em>BMJ</em>, <em>Annals of Emergency Medicine</em>, <em>Nature Reviews Neurology</em>, <em>Annals of Neurology</em></p>
     <p class="sources" style="margin-top:8px;">Last reviewed: May 21, 2026</p>
 </div>
 
@@ -1275,7 +1281,7 @@ footer {
 
 <!-- EMERGENCY BOX -->
 <div class="emergency-box">
-    <h3>⚠️ When to Seek Emergency Care Immediately</h3>
+    <h3>When to Seek Emergency Care Immediately</h3>
     <p>Go to the emergency department — or call emergency services — if any of the following apply:</p>
     <ul>
         <li><strong>A "first or worst" headache</strong> — sudden, severe, unlike any migraine you've had before</li>
@@ -1398,7 +1404,7 @@ footer {
 
 <!-- FULL DISCLAIMER -->
 <div class="full-disclaimer" id="medical-disclaimer">
-    <h3>⚕️ Medical Disclaimer</h3>
+    <h3>Medical Disclaimer</h3>
     <p>This article is for educational and informational purposes only. It is not medical advice and does not replace consultation with a qualified healthcare professional. Status migrainosus is a medical emergency that requires direct evaluation by a physician — typically in an emergency department or neurology clinic — and treatment must be tailored to the individual patient based on their medical history, current medications, comorbidities, and contraindications.</p>
     <p>The medications, doses, and protocols described in this article are presented for informational purposes only. Dihydroergotamine (DHE), ergot derivatives, triptans, and ditans have important cardiovascular contraindications, including coronary artery disease, uncontrolled hypertension, peripheral vascular disease, and pregnancy. CGRP monoclonal antibodies and gepants have specific eligibility requirements, drug-drug interactions, and side-effect profiles. Magnesium, valproate, dexamethasone, and ketorolac each carry risks that must be assessed by a clinician.</p>
     <p>A sudden severe headache — a "first or worst" headache, a thunderclap headache, or a headache accompanied by new neurological symptoms, fever, stiff neck, or recent head injury — may be a sign of a life-threatening condition such as stroke, subarachnoid hemorrhage, meningitis, or cerebral venous thrombosis. Do not delay seeking emergency evaluation in any of these scenarios. If you are unsure whether your headache is a migraine or something more serious, err on the side of being evaluated.</p>
@@ -1407,7 +1413,7 @@ footer {
 
 <!-- REFERENCES -->
 <section id="references">
-    <h3>📚 References</h3>
+    <h3>References</h3>
     <ol>
         <li>Headache Classification Committee of the International Headache Society. "The International Classification of Headache Disorders, 3rd edition." <em>Cephalalgia</em>, 38(1):1-211 (2018). <a href="https://doi.org/10.1177/0333102417738202" target="_blank" rel="noopener">doi:10.1177/0333102417738202</a>. <strong>Study design:</strong> Clinical guideline / Expert consensus.</li>
         <li>Beltramone M, Donnet A, et al. "Incidence of Status Migrainosus in Olmsted County, Minnesota: Characterization and Predictors of Recurrence." <em>Neurology: Clinical Practice</em> (2023). <a href="https://doi.org/10.1212/CPJ.0000000000200194" target="_blank" rel="noopener">doi:10.1212/CPJ.0000000000200194</a>. <strong>Study design:</strong> Population-based retrospective cohort. <strong>n=237.</strong></li>

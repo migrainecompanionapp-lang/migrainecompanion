@@ -447,6 +447,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -543,7 +548,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -562,7 +568,7 @@
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+            <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
         </div>
     </header>
 
@@ -574,9 +580,9 @@
                 <h1>The Bloodwork Nobody Orders: Vitamin D, B12, and the Deficiencies Hiding in Your Migraine</h1>
                 <p class="article-subtitle">Ferritin under 50. Vitamin D under 40. B12 under 500. Each one is &ldquo;normal&rdquo; by lab standards and quietly devastating to a migraine brain. The five blood tests to request at your next appointment &mdash; and how to read the results.</p>
                 <div class="article-meta">
-                    <span>&#x1F4C5; June 2026</span>
-                    <span>&#x23F1; 7 min read</span>
-                    <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                    <span>June 2026</span>
+                    <span>7 min read</span>
+                    <span>Rustam Iuldashov</span>
                 </div>
             </div>
         </div>
@@ -663,7 +669,7 @@
                 </section>
 
                 <div class="emergency-box">
-                    <h3>&#x26A0;&#xFE0F; When to see a doctor, not a supplement aisle</h3>
+                    <h3>When to see a doctor, not a supplement aisle</h3>
                     <p>These five tests are a map for a conversation with your physician &mdash; not a license to self-diagnose. Severe deficiencies can have serious underlying causes that need investigating, and a very low B12 paired with numbness, balance trouble, or memory changes is a medical problem, not a wellness tweak. <strong>Seek emergency care &mdash; not bloodwork &mdash; for:</strong></p>
                     <ul>
                         <li>A <strong>new, sudden, or &ldquo;worst headache of my life&rdquo;</strong> with thunderclap onset</li>
@@ -690,7 +696,7 @@
                     <p>Walk in with a short, specific list, read your results against the optimal targets here rather than the lab flags alone, and leave the supplementing to a plan you build with your doctor.</p>
 
                     <div class="action-box">
-                        <h3>&#x1F5FA;&#xFE0F; How to Ask for These Five Tests</h3>
+                        <h3>How to Ask for These Five Tests</h3>
                         <p><em>&ldquo;I&rsquo;d like to check ferritin, 25-hydroxyvitamin D, vitamin B12, RBC magnesium, and homocysteine &mdash; I&rsquo;m working on my migraines and want to rule out treatable deficiencies.&rdquo;</em></p>
                         <ol>
                             <li><strong>Ask for the actual numbers</strong>, not a verdict of &ldquo;normal.&rdquo; You can&rsquo;t read what you can&rsquo;t see.</li>
@@ -779,7 +785,7 @@
                 </div>
 
                 <div class="full-disclaimer">
-                    <h3>&#x2695;&#xFE0F; Full Medical Disclaimer</h3>
+                    <h3>Full Medical Disclaimer</h3>
                     <p>This article is written by Rustam Iuldashov, a patient with 30 years of personal experience living with migraine. It is intended for educational and informational purposes only and does not constitute medical advice. The author is not a licensed physician.</p>
                     <p>Blood test reference ranges and &ldquo;optimal&rdquo; targets vary between laboratories, countries, and individuals, and a result should always be interpreted in the context of your full health picture by a clinician. The deficiency thresholds discussed here describe patterns seen in research and do not mean any single number diagnoses or rules out a condition on its own.</p>
                     <p>Supplements &mdash; including iron, vitamin D, B12, and magnesium &mdash; can interact with medications, carry upper safe limits, and may be harmful in excess or in certain medical conditions; some can mask or worsen underlying problems if taken without testing and supervision. <strong>Never self-treat a suspected deficiency.</strong> Do not start, stop, or change any supplement or medication without consulting your doctor. If you experience a new, sudden, or severe headache, or any headache with the neurological symptoms listed in the emergency box above, seek medical care without delay.</p>
@@ -814,7 +820,7 @@
                             <h3>Rustam Iuldashov</h3>
                             <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. His approach combines first-hand patient experience with peer-reviewed medical research and narrative therapy principles (Michael White &amp; David Epston). He is not a medical professional.</p>
                             <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: Rustam is the developer of the Migraine Companion app mentioned in this article. He has no financial relationship with any supplement manufacturer, laboratory or diagnostic-testing company, or pharmaceutical maker referenced or implied in this article. No sponsored content. No affiliate links.</em></p>
-                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: mi-companion.com/contact &middot; &#x1F310; Website: mi-companion.com</p>
+                            <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: mi-companion.com/contact &middot; Website: mi-companion.com</p>
                         </div>
                     </div>
 

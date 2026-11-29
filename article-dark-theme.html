@@ -426,6 +426,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -522,7 +527,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -542,7 +548,7 @@
 <header>
     <div class="header-content">
         <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
     </div>
 </header>
 
@@ -554,9 +560,9 @@
             <h1>Designed for the Dark: Mi&rsquo;s Features for When Light Is the Enemy</h1>
             <p class="article-subtitle">When a migraine hits, picking up your phone feels like a gamble. One wrong screen and the pain doubles. Here&rsquo;s why Mi was built around the science of photophobia.</p>
             <div class="article-meta">
-                <span>&#x1F4C5; March 2026</span>
-                <span>&#x23F1; 5 min read</span>
-                <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                <span>March 2026</span>
+                <span>5 min read</span>
+                <span>Rustam Iuldashov</span>
             </div>
         </div>
     </div>
@@ -609,7 +615,7 @@
             </section>
 
             <div class="emergency-box">
-                <h3>&#x1FA7A; When to Seek Immediate Medical Help</h3>
+                <h3>When to Seek Immediate Medical Help</h3>
                 <p>Light sensitivity combined with any of the following is a medical emergency &mdash; do not wait:</p>
                 <ul>
                     <li>Sudden, severe headache unlike any you have had before (&ldquo;thunderclap headache&rdquo;)</li>
@@ -680,7 +686,7 @@
             <div class="separator"></div>
 
             <div class="action-box">
-                <h3>&#x1F319; Built for the Dark Moments</h3>
+                <h3>Built for the Dark Moments</h3>
                 <p>Mi was designed from the first line of code around a single assumption: sometimes your user can barely open their eyes. Every color, every tap, every brightness decision reflects that.</p>
                 <p style="margin-top:12px;margin-bottom:0;">Built by someone who has lived with migraine for 30 years and needed this app to exist.</p>
             </div>
@@ -737,7 +743,7 @@
             </div>
 
             <div class="full-disclaimer" id="medical-disclaimer">
-                <h3>&#x2695;&#xFE0F; Important Medical Disclaimer</h3>
+                <h3>Important Medical Disclaimer</h3>
                 <p>This article is for informational and educational purposes only and does not constitute medical advice, diagnosis, or treatment. The author, Rustam Iuldashov, is not a licensed physician, neurologist, or healthcare professional. He is a patient advocate with 30 years of personal experience living with chronic migraine.</p>
                 <p>All clinical claims in this article are sourced from peer-reviewed research published in indexed medical journals. Study designs and sample sizes are noted where applicable. The dark theme design and Breathing Garden feature described here are supportive tools &mdash; not validated clinical interventions for photophobia.</p>
                 <p>Migraine Companion is a self-management tracking tool. It does not diagnose, treat, or prescribe. If you are experiencing new, severe, or unusual headache symptoms &mdash; particularly with fever, stiff neck, vision changes, confusion, or neurological deficits &mdash; seek emergency medical care immediately. Do not use this article or any app feature to self-diagnose or delay treatment.</p>
@@ -781,7 +787,7 @@
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. The dark theme was not a design trend &mdash; it was a necessity built from 30 years of reaching for a phone in a dark room and wincing.</p>
                         <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: Rustam is the developer of the Migraine Companion app described in this article. He receives no funding from pharmaceutical companies, display technology manufacturers, or any other commercial entity. All design decisions described here were made independently. This article contains no sponsored content.</em></p>
-                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: mi-companion.com/contact &middot; &#x1F310; Website: mi-companion.com</p>
+                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: mi-companion.com/contact &middot; Website: mi-companion.com</p>
                     </div>
                 </div>
 

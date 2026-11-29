@@ -448,6 +448,11 @@
         body:not(#_) .logo span { color: var(--cat); }
         body:not(#_) .back-link:hover, body:not(#_) .ask-mi-link:hover { color: rgb(var(--hd-rgb)); }
         body:not(#_) .article-meta { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; margin-top: 20px; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+        body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { content: '\00b7'; margin-right: 14px; opacity: 0.55; }
+        body:not(#_) .article-section:first-of-type > p:first-of-type::first-letter { font-family: 'Cormorant Garamond', serif; font-size: 3.7em; font-weight: 600; line-height: 0.82; float: left; padding: 6px 10px 0 0; color: var(--cat); }
+        body:not(#_) .article-section:first-of-type > p:first-of-type { display: flow-root; }
+        body:not(#_) .emergency-box h3 { display: flex; align-items: flex-start; gap: 10px; }
+        body:not(#_) .emergency-box h3::before { content: '!'; flex: 0 0 auto; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid var(--gold); border-radius: 50%; font-size: 0.78rem; font-weight: 700; line-height: 17px; text-align: center; color: var(--gold); }
         body:not(#_) .article-subtitle { font-style: italic; color: rgba(255,255,255,0.88); text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
         body:not(#_) .article-tag { display: inline-block; background: linear-gradient(rgba(var(--cat-rgb),0.16), rgba(var(--cat-rgb),0.16)), rgba(13,13,13,0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); margin-bottom: 18px; border: 1px solid rgba(var(--cat-rgb),0.40); color: var(--cat); font-size: 0.72rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; letter-spacing: 0.12em; text-transform: uppercase; }
         body:not(#_) h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; color: #fff; }
@@ -544,7 +549,8 @@
             body:not(#_) h1 { font-size: 2.05rem; }
             body:not(#_) .article-header { padding-top: 96px; }
             body:not(#_) .article-subtitle { font-size: 1.04rem; line-height: 1.6; }
-            body:not(#_) .article-meta { flex-direction: row; gap: 4px 14px; }
+            body:not(#_) .article-meta { flex-direction: row; gap: 4px 10px; font-size: 0.8rem; }
+            body:not(#_) .article-meta span + span::before, body:not(#_) .hero-meta span + span::before { margin-right: 10px; }
             body:not(#_) .download-btn, body:not(#_) .download-btn-lavender { width: 100%; max-width: 300px; padding: 14px 18px; font-size: 0.95rem; }
             body:not(#_) .article-content h2 { font-size: 1.65rem; }
             body:not(#_) .article-section > p { font-size: 1.03rem; line-height: 1.8; }
@@ -564,7 +570,7 @@
 <header>
     <div class="header-content">
         <a href="index.html" class="logo">M<span>I</span>graine Companion</a>
-        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">✨ Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
+        <div class="header-nav-links"><a href="ask-mi.html" class="ask-mi-link">Ask Mi</a><a href="blog.html" class="back-link">&larr; Back to Blog</a></div>
     </div>
 </header>
 
@@ -576,9 +582,9 @@
             <h1>The Age Nobody Talks About: Migraine After 60</h1>
             <p class="article-subtitle">Everyone said it would stop. But for millions, migraines don&rsquo;t disappear after 60 &mdash; they transform. New symptoms, forbidden medications, and a headache that looks terrifyingly like a stroke.</p>
             <div class="article-meta">
-                <span>&#x1F4C5; March 2026</span>
-                <span>&#x23F1; 9 min read</span>
-                <span>&#x270D;&#xFE0F; Rustam Iuldashov</span>
+                <span>March 2026</span>
+                <span>9 min read</span>
+                <span>Rustam Iuldashov</span>
             </div>
         </div>
     </div>
@@ -697,7 +703,7 @@
                 <p class="table-caption">This table is a quick reference guide, not a diagnostic tool. Always consult a physician for evaluation.</p>
 
                 <div class="emergency-box">
-                    <h3>&#x26A0;&#xFE0F; When to Act &mdash; and How Fast</h3>
+                    <h3>When to Act &mdash; and How Fast</h3>
                     <p class="emergency-subtitle">Call emergency services immediately if you have:</p>
                     <ul>
                         <li>A sudden, &ldquo;thunderclap&rdquo; headache &mdash; the worst of your life</li>
@@ -853,7 +859,7 @@
             </div>
 
             <div class="full-disclaimer">
-                <h3>&#x2695;&#xFE0F; Important Medical Disclaimer</h3>
+                <h3>Important Medical Disclaimer</h3>
                 <p>This article is for informational and educational purposes only and does not constitute medical advice, diagnosis, or treatment. The author, Rustam Iuldashov, is not a licensed physician, neurologist, or healthcare professional. He is a patient advocate with 30 years of personal experience living with chronic migraine.</p>
                 <p>All clinical claims in this article are sourced from peer-reviewed research published in indexed medical journals. Study designs and sample sizes are noted where applicable.</p>
                 <p>Decisions about triptans, CGRP-targeting medications, NSAIDs, and acetaminophen all carry individualized risks and benefits that depend on your specific cardiovascular history, kidney function, medication list, and comorbidities. Always consult a qualified healthcare provider &mdash; ideally one with expertise in both headache medicine and internal medicine &mdash; for questions about your individual treatment plan.</p>
@@ -890,7 +896,7 @@
                         <h3>Rustam Iuldashov</h3>
                         <p><strong>Creator &amp; Developer</strong> &mdash; 30 years living with migraine. Solo developer from Ukraine who built Migraine Companion during wartime. This article reflects both personal experience and current neuroscience findings.</p>
                         <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);"><em>Transparency &amp; Conflict of Interest Disclosure: The author is the creator of the Migraine Companion app mentioned in this article. This article was written independently and is not sponsored by any pharmaceutical company, triptan manufacturer, or CGRP antibody producer. No funding was received for this content.</em></p>
-                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">&#x1F4E7; Contact: mi-companion.com/contact &middot; &#x1F310; Website: mi-companion.com</p>
+                        <p style="margin-top:8px;font-size:0.8rem;color:var(--text-dark);">Contact: mi-companion.com/contact &middot; Website: mi-companion.com</p>
                     </div>
                 </div>
 
