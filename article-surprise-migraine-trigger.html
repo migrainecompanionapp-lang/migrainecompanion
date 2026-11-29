@@ -478,7 +478,6 @@
         body:not(#_) .related-card h4 { font-family: 'Inter', sans-serif; color: rgb(var(--card-rgb)); font-size: 1.08rem; font-weight: 600; margin: 0 0 8px; }
         body:not(#_) .related-card p { font-size: 0.94rem; color: var(--text-light); margin: 0; line-height: 1.55; }
 
-        body:not(#_) .medical-disclaimer { border-bottom: 1px solid rgba(var(--hd-rgb),0.18); }
         body:not(#_) .full-disclaimer { background: rgba(var(--disc-rgb),0.04); border: 1px solid rgba(var(--disc-rgb),0.18); border-radius: 16px; padding: 28px; margin: 48px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.10), inset 0 1px 0 rgba(255,255,255,0.03); }
         body:not(#_) .full-disclaimer h3 { font-family: 'Inter', sans-serif; font-size: 1.05rem; font-weight: 700; color: #fff; }
         body:not(#_) .full-disclaimer a, body:not(#_) .editorial-standards a { color: var(--lavender); text-decoration: none; border-bottom: 1px solid rgba(139,122,168,0.4); }
@@ -506,6 +505,21 @@
         body:not(#_) .mi-fig::before { content: ''; position: absolute; top: 0; left: 24px; right: 24px; height: 2px; background: linear-gradient(90deg, transparent, var(--cat), transparent); opacity: 0.8; }
         body:not(#_) .mi-fig-title { font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 600; }
         body:not(#_) .mi-fig summary { color: rgb(var(--lk-rgb)); }
+        body:not(#_) #article-meta { text-align: left !important; padding: 34px 0 0 !important; }
+        body:not(#_) #article-meta p:first-child { font-size: 0.76rem !important; font-weight: 700 !important; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cat) !important; margin-bottom: 10px !important; }
+        body:not(#_) #article-meta p + p { font-size: 0.9rem !important; line-height: 1.65; color: var(--text-light) !important; }
+        body:not(#_) .medical-disclaimer, body:not(#_) .intro-disclaimer, body:not(#_) .notice-box { text-align: left; font-style: normal; font-size: 0.86rem; line-height: 1.65; color: var(--text-dark); background: rgba(255,255,255,0.015); border: 1px solid rgba(var(--cat-rgb),0.12); border-left: 2px solid rgba(var(--cat-rgb),0.55); border-radius: 0 12px 12px 0; padding: 16px 18px; margin: 22px 0 44px; }
+        body:not(#_) .medical-disclaimer strong, body:not(#_) .intro-disclaimer strong, body:not(#_) .notice-box strong { color: var(--text-light); font-style: normal; font-weight: 600; }
+        body:not(#_) .medical-disclaimer em { color: var(--text-dark); }
+        body:not(#_) .medical-disclaimer br + br { display: none; }
+        body:not(#_) .mi-fig-sub { letter-spacing: 0.01em; }
+        body:not(#_) .mi-panel-big { font-family: 'Cormorant Garamond', serif; font-size: 1.38rem; font-weight: 600; line-height: 1.2; }
+        body:not(#_) .mi-stat b { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; font-weight: 600; color: var(--cat); }
+        body:not(#_) .mi-stat { background: rgba(var(--cat-rgb),0.07); border-color: rgba(var(--cat-rgb),0.22); }
+        body:not(#_) .mi-fig-line { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 1.3rem; line-height: 1.4; color: var(--cat); }
+        body:not(#_) .mi-pill b, body:not(#_) .mi-step b, body:not(#_) .mi-node b { font-family: 'Cormorant Garamond', serif; font-size: 1.22rem; font-weight: 600; }
+        body:not(#_) .mi-table td:first-child { font-family: 'Cormorant Garamond', serif; font-size: 1.12rem; }
+        body:not(#_) .mi-table td:last-child { color: var(--cat); }
         body:not(#_) .mi-faq { margin: 60px 0; padding: 36px 36px 12px; border-radius: 24px; background: rgba(var(--cat-rgb),0.03); border: 1px solid rgba(var(--cat-rgb),0.16); position: relative; box-shadow: 0 4px 24px rgba(0,0,0,0.18), inset 0 1px 0 rgba(var(--cat-rgb),0.06); }
         body:not(#_) .mi-faq::before { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 120px; height: 1px; background: linear-gradient(90deg, transparent, var(--cat), transparent); opacity: 0.6; }
         body:not(#_) .article-content .mi-faq h2 { font-size: 1.8rem; text-align: center; margin-bottom: 18px; }
@@ -536,6 +550,9 @@
             body:not(#_) .related-card { padding: 20px; }
             body:not(#_) .mi-faq, body:not(#_) .faq-section { padding: 28px 20px 6px; }
             body:not(#_) .mi-fig-title { font-size: 1.5rem; }
+            body:not(#_) .mi-panel-big { font-size: 1.22rem; }
+            body:not(#_) .mi-step b { font-size: 1.05rem; }
+            body:not(#_) .mi-stat b { font-size: 1.6rem; }
             body:not(#_) .full-disclaimer, body:not(#_) .editorial-standards { padding: 22px; }
         }
 </style>
