@@ -19,7 +19,7 @@
     <meta property="og:image" content="https://mi-companion.com/images/hero-food-detective.webp">
     <meta property="og:url" content="https://mi-companion.com/food-detective.html">
     <meta property="article:published_time" content="2026-03-07">
-    <meta property="article:modified_time" content="2026-03-07">
+    <meta property="article:modified_time" content="2026-11-29">
     <meta property="article:author" content="Rustam Iuldashov">
     <meta property="article:section" content="Tips">
     <script type="application/ld+json">
@@ -36,7 +36,7 @@
         "description": "Evidence-based guide to running your own migraine elimination trial. Covers chocolate myth, threshold theory, DAO enzyme science, and a step-by-step protocol. 22 peer-reviewed sources.",
         "image": "https://mi-companion.com/images/hero-food-detective.webp",
         "datePublished": "2026-03-07",
-        "dateModified": "2026-03-07",
+        "dateModified": "2026-11-29",
         "author": {
             "@type": "Person",
             "name": "Rustam Iuldashov",
@@ -185,6 +185,110 @@
         .copyright { color: var(--text-dark); font-size: 0.85rem; }
 
         @media (max-width: 768px) { h1 { font-size: 2rem; } h2 { font-size: 1.5rem; } .article-hero { height: auto; min-height: 400px; align-items: flex-end; padding-bottom: 40px; } p { font-size: 1rem; } .article-content { padding: 40px 0 60px; } .author-card { flex-direction: column; text-align: center; } .data-card, .insight-card, .emergency-box { padding: 20px 24px; } .action-box { padding: 24px; } .article-meta { flex-direction: column; gap: 8px; } }
+
+        /* Simple coded figures + quick answers */
+        .mi-fig { margin: 48px 0; border-radius: 16px; border: 1px solid rgba(139,122,168,0.14); background: linear-gradient(180deg, rgba(20,20,25,0.95) 0%, rgba(13,13,13,0.95) 100%); box-shadow: 0 20px 60px rgba(0,0,0,0.35), 0 4px 12px rgba(0,0,0,0.20); overflow: hidden; }
+        .mi-fig-body { padding: 28px 24px 24px; }
+        .mi-fig-title { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; line-height: 1.2; color: #fff; text-align: center; margin: 0 0 6px; }
+        .mi-fig-sub { line-height: 1.4; font-size: 0.92rem; color: var(--text-light); text-align: center; margin: 0 0 22px; }
+        .mi-fig-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .mi-panel { border-radius: 14px; padding: 16px; border: 1px solid rgba(139,122,168,0.18); background: rgba(139,122,168,0.05); }
+        .mi-panel.is-teal { border-color: rgba(107,155,170,0.35); background: rgba(107,155,170,0.07); }
+        .mi-panel.is-gold { border-color: rgba(197,160,89,0.35); background: rgba(197,160,89,0.07); }
+        .mi-panel svg { width: 100%; height: auto; display: block; border-radius: 10px; }
+        .mi-panel-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--lavender); margin: 14px 0 4px; }
+        .mi-panel.is-teal .mi-panel-label { color: var(--teal); }
+        .mi-panel.is-gold .mi-panel-label { color: var(--gold); }
+        .mi-panel-text { font-size: 0.98rem; line-height: 1.45; color: var(--text); margin: 0; }
+        .mi-panel-text strong { color: #fff; }
+        .mi-stats { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+        .mi-stat { flex: 1 1 110px; border-radius: 10px; padding: 10px 12px; background: rgba(107,155,170,0.10); border: 1px solid rgba(107,155,170,0.25); }
+        .mi-stat b { display: block; font-size: 1.35rem; line-height: 1.1; color: #fff; font-weight: 700; }
+        .mi-stat span { display: block; line-height: 1.35; margin-top: 4px; font-size: 0.8rem; color: var(--text-light); }
+        .mi-fig-line { line-height: 1.4; margin: 20px 0 0; text-align: center; font-size: 1.02rem; color: #fff; font-weight: 600; }
+        .mi-fig figcaption { line-height: 1.55; padding: 14px 20px; font-size: 0.85rem; color: var(--text-light); text-align: center; font-style: italic; border-top: 1px solid rgba(139,122,168,0.10); }
+        .mi-fig details { border-top: 1px solid rgba(139,122,168,0.10); }
+        .mi-fig summary { cursor: pointer; padding: 12px 20px; font-size: 0.85rem; color: var(--lavender); text-align: center; list-style: none; }
+        .mi-fig summary::-webkit-details-marker { display: none; }
+        .mi-fig summary::after { content: ' \25BE'; }
+        .mi-fig details[open] summary::after { content: ' \25B4'; }
+        .mi-fig details img { width: 100%; height: auto; display: block; }
+        .mi-flow { stroke-dasharray: 5 9; animation: miflow 2.4s linear infinite; }
+        @keyframes miflow { to { stroke-dashoffset: -28; } }
+        @media (prefers-reduced-motion: reduce) { .mi-flow { animation: none; } }
+        .mi-bars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: end; height: 190px; padding: 0 4px; border-bottom: 1px solid rgba(139,122,168,0.25); }
+        .mi-bar { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
+        .mi-bar b { font-size: 1.3rem; color: #fff; margin-bottom: 6px; }
+        .mi-bar i { display: block; width: 100%; max-width: 110px; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, rgba(107,155,170,0.85), rgba(107,155,170,0.35)); }
+        .mi-bar.is-low i { background: linear-gradient(180deg, rgba(139,122,168,0.90), rgba(139,122,168,0.40)); }
+        .mi-bar-labels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 10px 4px 0; }
+        .mi-bar-labels div { text-align: center; font-size: 0.86rem; line-height: 1.3; color: var(--text); }
+        .mi-bar-labels small { display: block; color: var(--text-light); font-size: 0.76rem; }
+        .mi-note { line-height: 1.45; margin: 14px 0 0; text-align: center; font-size: 0.78rem; color: var(--text-light); }
+        .mi-chain { display: flex; flex-direction: column; align-items: center; }
+        .mi-node { width: 100%; max-width: 380px; text-align: center; border-radius: 14px; padding: 14px 16px; border: 1px solid rgba(197,160,89,0.40); background: rgba(197,160,89,0.08); }
+        .mi-node.is-lav { border-color: rgba(139,122,168,0.45); background: rgba(139,122,168,0.10); }
+        .mi-node b { display: block; font-size: 1.1rem; color: #fff; }
+        .mi-node span { display: block; line-height: 1.4; margin-top: 2px; font-size: 0.9rem; color: var(--text-light); }
+        .mi-link { width: 2px; height: 26px; background: linear-gradient(180deg, rgba(197,160,89,0.7), rgba(139,122,168,0.7)); }
+        .mi-fork { width: 50%; height: 22px; border: 2px solid rgba(139,122,168,0.6); border-bottom: none; border-radius: 14px 14px 0 0; }
+        .mi-chain .mi-fig-grid { width: 100%; }
+        .mi-chain .mi-panel { text-align: center; }
+        .mi-chain .mi-panel-label { margin-top: 0; }
+        .mi-faq { margin: 56px 0; }
+        .mi-faq h2 { margin-bottom: 20px; }
+        .mi-faq-item { padding: 20px 0; border-top: 1px solid rgba(139,122,168,0.14); }
+        .mi-faq-item:last-child { border-bottom: 1px solid rgba(139,122,168,0.14); }
+        .mi-faq-item h3 { font-size: 1.08rem; font-weight: 700; color: #fff; margin: 0 0 8px; font-family: 'Inter', sans-serif; }
+        .mi-faq-item p { font-size: 0.98rem; margin: 0; color: var(--text); }
+
+        .mi-fig-grid.is-three { grid-template-columns: repeat(3, 1fr); }
+        .mi-panel.is-lav { border-color: rgba(139,122,168,0.40); background: rgba(139,122,168,0.09); }
+        .mi-panel.is-green { border-color: rgba(106,170,122,0.38); background: rgba(106,170,122,0.07); }
+        .mi-panel.is-green .mi-panel-label { color: var(--green); }
+        .mi-panel > .mi-panel-label:first-child { margin-top: 0; }
+        .mi-panel-big { font-size: 1.12rem; font-weight: 700; color: #fff; line-height: 1.3; margin: 0 0 6px; }
+        .mi-pills { display: flex; flex-direction: column; gap: 8px; width: 100%; max-width: 380px; }
+        .mi-pill { border-radius: 12px; padding: 10px 14px; text-align: center; border: 1px solid rgba(107,155,170,0.35); background: rgba(107,155,170,0.09); }
+        .mi-pill b { display: block; color: #fff; font-size: 1rem; line-height: 1.3; }
+        .mi-pill span { display: block; font-size: 0.84rem; line-height: 1.35; color: var(--text-light); }
+        .mi-pill.is-gold { border-color: rgba(197,160,89,0.40); background: rgba(197,160,89,0.09); }
+        .mi-pill.is-lav { border-color: rgba(139,122,168,0.45); background: rgba(139,122,168,0.10); }
+        .mi-pill.is-green { border-color: rgba(106,170,122,0.40); background: rgba(106,170,122,0.08); }
+        .mi-plus { text-align: center; color: var(--text-light); font-size: 1rem; line-height: 1; }
+        .mi-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; position: relative; }
+        .mi-step { border-radius: 14px; padding: 14px 12px; text-align: center; border: 1px solid rgba(139,122,168,0.22); background: rgba(139,122,168,0.06); }
+        .mi-step:nth-child(2) { border-color: rgba(197,160,89,0.38); background: rgba(197,160,89,0.08); }
+        .mi-step:nth-child(3) { border-color: rgba(106,170,122,0.42); background: rgba(106,170,122,0.10); }
+        .mi-step small { display: block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-light); }
+        .mi-step b { display: block; font-size: 1.05rem; color: #fff; margin: 4px 0; line-height: 1.25; }
+        .mi-step span { display: block; font-size: 0.85rem; line-height: 1.35; color: var(--text); }
+        .mi-table { width: 100%; border-collapse: collapse; }
+        .mi-table th { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--text-light); text-align: left; padding: 0 8px 10px; }
+        .mi-table td { padding: 12px 8px; border-top: 1px solid rgba(139,122,168,0.16); font-size: 0.92rem; line-height: 1.35; color: var(--text); vertical-align: top; }
+        .mi-table td:first-child { color: #fff; font-weight: 700; }
+        .mi-table td:last-child { color: var(--teal); font-weight: 600; }
+        .mi-list { list-style: none; margin: 0; padding: 0; }
+        .mi-list li { font-size: 0.92rem; line-height: 1.4; color: var(--text); padding: 5px 0 5px 16px; position: relative; }
+        .mi-list li::before { content: ''; position: absolute; left: 0; top: 13px; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: 0.45; }
+        .references a { overflow-wrap: anywhere; }
+        @media (max-width: 600px) {
+            .mi-fig-grid.is-three { grid-template-columns: 1fr; }
+            .mi-step { padding: 12px 6px; }
+            .mi-step b { font-size: 0.95rem; }
+            .mi-step span { font-size: 0.78rem; }
+            .mi-table td { font-size: 0.84rem; padding: 10px 5px; }
+            .mi-table th { padding: 0 5px 8px; font-size: 0.66rem; }
+        }
+        @media (max-width: 600px) {
+            .mi-fig-body { padding: 22px 14px 18px; }
+            .mi-fig-title { font-size: 1.35rem; }
+            .mi-fig-grid { gap: 10px; }
+            .mi-panel { padding: 12px; }
+            .mi-panel-text { font-size: 0.9rem; }
+            .mi-fig-grid.is-stack { grid-template-columns: 1fr; }
+            .mi-bar b { font-size: 1.1rem; }
+        }
     </style>
     <link rel="stylesheet" href="article-category-colors.css">
 <style>.header-nav-links{display:flex;align-items:center;gap:20px}.ask-mi-link{color:var(--text-light);text-decoration:none;font-size:0.9rem;font-weight:500;transition:color .3s;display:flex;align-items:center;gap:6px}.ask-mi-link:hover{color:var(--lavender)}</style>
@@ -230,6 +334,38 @@
         .cta-box { box-shadow: 0 8px 32px rgba(0,0,0,0.25), 0 2px 6px rgba(0,0,0,0.15), inset 0 1px 0 rgba(255,255,255,0.05); }
         .editorial-standards { box-shadow: 0 2px 12px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.03); }
 </style>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How do I find my migraine food triggers?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Run your own elimination trial with a diary. In a 90-day diary study of 326 patients, 85% had a one-of-a-kind trigger pattern, with only 4 real triggers on average."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is chocolate a migraine trigger?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Probably not. In double-blind trials chocolate performed no differently than a placebo."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the bucket theory of migraine?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Triggers add up through the day until a threshold is crossed. The question is less “what food caused this?” and more “how full was my bucket today?”"
+            }
+        }
+    ]
+}
+    </script>
 </head>
 <body data-category="tips">
     <header>
@@ -352,9 +488,19 @@
                     <p>This concept &mdash; <strong><a href="article-understanding-triggers.html">trigger stacking</a></strong> &mdash; rewrites the rules. You&rsquo;re not hunting for one villain. You&rsquo;re measuring how much water is already in the container before you add anything.<sup>[8]</sup></p>
                 </section>
 
-                <figure class="article-image">
-                    <img src="images/article-bucket-threshold.webp" alt="The Bucket — infographic showing how multiple triggers stack throughout a single day until the migraine threshold is exceeded. Poor sleep, stress, skipped lunch, weather, perfume, and aged cheese at dinner — the cheese was the last drop" width="1536" height="1024" loading="lazy" decoding="async">
+                <figure class="mi-fig">
+                    <div class="mi-fig-body">
+                        <p class="mi-fig-title">The bucket</p>
+                        <p class="mi-fig-sub">Why the same food triggers a migraine on Tuesday but not Saturday</p>
+                        <div class="mi-chain"><div class="mi-pills"><div class="mi-pill "><b>Poor sleep</b><span>5 hours</span></div><div class="mi-plus">+</div><div class="mi-pill is-lav"><b>Work stress</b><span>a deadline</span></div><div class="mi-plus">+</div><div class="mi-pill is-gold"><b>Skipped lunch</b><span>at 12:30</span></div><div class="mi-plus">+</div><div class="mi-pill "><b>Weather front</b><span>moving in</span></div><div class="mi-plus">+</div><div class="mi-pill is-lav"><b>Strong perfume</b><span>on the train</span></div><div class="mi-plus">+</div><div class="mi-pill is-green"><b>Aged cheese</b><span>at dinner</span></div></div></div>
+
+                        <p class="mi-fig-line">The cheese was not the cause. It was the last drop.</p>
+                    </div>
                     <figcaption>The Bucket &mdash; why the same food triggers a migraine on Tuesday but not Saturday. The cheese wasn&rsquo;t the cause. It was the last drop. [6, 7, 8]</figcaption>
+                    <details>
+                        <summary>See the detailed version</summary>
+                        <img src="images/article-bucket-threshold.webp" alt="The Bucket — infographic showing how multiple triggers stack throughout a single day until the migraine threshold is exceeded. Poor sleep, stress, skipped lunch, weather, perfume, and aged cheese at dinner — the cheese was the last drop" width="1536" height="1024" loading="lazy" decoding="async">
+                    </details>
                 </figure>
 
                 <div class="separator">* * *</div>
@@ -374,9 +520,23 @@
                     <p>For many people, the real trigger isn&rsquo;t a single food. It&rsquo;s the <strong>total histamine load</strong> colliding with a body that can&rsquo;t process it fast enough. One piece of aged cheese? Fine. Aged cheese plus a glass of wine plus fermented pickles plus tomato sauce on the same evening? That&rsquo;s a <a href="article-histamine-migraine.html">histamine avalanche</a> in a DAO-deficient system.</p>
                 </section>
 
-                <figure class="article-image">
-                    <img src="images/article-hidden-gatekeeper.webp" alt="The Hidden Gatekeeper — infographic comparing normal DAO function versus DAO deficiency, showing how histamine from food passes through unchecked when DAO enzymes are insufficient, with 87% statistic and RCT data" width="1536" height="1024" loading="lazy" decoding="async">
+                <figure class="mi-fig">
+                    <div class="mi-fig-body">
+                        <p class="mi-fig-title">The hidden gatekeeper</p>
+                        <p class="mi-fig-sub">How one enzyme decides whether dinner becomes a migraine</p>
+                        <div class="mi-fig-grid ">
+                            <div class="mi-panel is-green"><p class="mi-panel-label">Enough DAO</p><p class="mi-panel-big">Histamine is broken down</p><p class="mi-panel-text">The brain is protected.</p></div>
+                            <div class="mi-panel is-gold"><p class="mi-panel-label">Low DAO</p><p class="mi-panel-big">Histamine passes through</p><p class="mi-panel-text">The threshold is crossed.</p></div>
+                        </div>
+                        <div class="mi-stats"><div class="mi-stat"><b>87%</b><span>of migraine patients had DAO deficiency in one study</span></div></div>
+
+                        <p class="mi-fig-line">For many people the trigger is not one food but the total load.</p>
+                    </div>
                     <figcaption>The Hidden Gatekeeper &mdash; how one enzyme determines whether dinner becomes a migraine. 87% of migraine patients had DAO deficiency. [9, 10]</figcaption>
+                    <details>
+                        <summary>See the detailed version</summary>
+                        <img src="images/article-hidden-gatekeeper.webp" alt="The Hidden Gatekeeper — infographic comparing normal DAO function versus DAO deficiency, showing how histamine from food passes through unchecked when DAO enzymes are insufficient, with 87% statistic and RCT data" width="1536" height="1024" loading="lazy" decoding="async">
+                    </details>
                 </figure>
 
                 <div class="separator">* * *</div>
@@ -445,6 +605,23 @@
 
                     <p>The detective work is slow. It takes weeks, discipline, and honest tracking. But when it&rsquo;s done, you&rsquo;ll hold something no generic article can give you: <strong>your own map, drawn from your own evidence</strong>.</p>
                     <p>A map is worth more than a thousand guesses.</p>
+                </section>
+
+
+                <section class="mi-faq" id="quick-answers">
+                    <h2>Quick Answers</h2>
+                    <div class="mi-faq-item">
+                        <h3>How do I find my migraine food triggers?</h3>
+                        <p>Run your own elimination trial with a diary. In a 90-day diary study of 326 patients, 85% had a one-of-a-kind trigger pattern, with only 4 real triggers on average.</p>
+                    </div>
+                    <div class="mi-faq-item">
+                        <h3>Is chocolate a migraine trigger?</h3>
+                        <p>Probably not. In double-blind trials chocolate performed no differently than a placebo.</p>
+                    </div>
+                    <div class="mi-faq-item">
+                        <h3>What is the bucket theory of migraine?</h3>
+                        <p>Triggers add up through the day until a threshold is crossed. The question is less &ldquo;what food caused this?&rdquo; and more &ldquo;how full was my bucket today?&rdquo;</p>
+                    </div>
                 </section>
 
                 <div class="related-box">
