@@ -2246,6 +2246,17 @@ main,footer{position:relative;z-index:2}
   .hero-scene{margin:0 20px 26px}
   .hero-scene img{border-radius:24px;aspect-ratio:768/690;object-fit:cover}
 }
+/* ════ STORY · one day and one night in Mi's garden, told by the backdrops ════ */
+.story-bg{position:absolute;inset:0;z-index:0;background-size:cover;background-repeat:no-repeat;filter:blur(5px) saturate(1.05);transform:scale(1.04);pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 50%,transparent 96%);mask-image:linear-gradient(to bottom,transparent 0%,#000 16%,#000 50%,transparent 96%)}
+.problem>.container,.morethan>.container,.science>.container,.roadmap>.container,.finalcta>.container{position:relative;z-index:1}
+.poem-band.poem-story{background-image:none!important;background:var(--charcoal)!important;min-height:0!important;padding:84px 24px;gap:56px;flex-wrap:wrap}
+.poem-band.poem-story .story-bg{filter:blur(46px) saturate(1.15);opacity:.5;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 25%,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 25%,#000 70%,transparent 100%)}
+.poem-scene{position:relative;z-index:1;margin:0;flex:0 0 auto;width:360px}
+.poem-scene img{display:block;width:100%;height:auto;border-radius:28px;border:1px solid rgba(222,195,131,.26);box-shadow:0 36px 80px -28px rgba(0,0,0,.75)}
+.poem-band.poem-story .poem-inner{position:relative;z-index:1;max-width:460px;text-align:left}
+.poem-stones.poem-story{flex-direction:row-reverse}
+@media(max-width:800px){.poem-band.poem-story{padding:56px 20px;gap:26px;flex-direction:column!important}.poem-scene{width:min(300px,78vw)}.poem-band.poem-story .poem-inner{text-align:center}}
 </style>
 </head>
 <body>
@@ -2437,6 +2448,7 @@ main,footer{position:relative;z-index:2}
 
         <!-- ═══ problem ═══ -->
         <section class="problem">
+    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-clouds.webp);background-position:center 20%;opacity:.34"></div>
     <div class="container">
         <div class="problem-head">
             <span class="section-eyebrow">The problem</span>
@@ -2497,8 +2509,9 @@ main,footer{position:relative;z-index:2}
 </section>
 
         <!-- ═══ poetry interlude · whisper (prediction) ═══ -->
-        <section class="poem-band poem-whisper">
-            <div class="poem-overlay"></div>
+        <section class="poem-band poem-whisper poem-story">
+            <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-poem-calm.webp);background-position:center 30%"></div>
+            <figure class="poem-scene"><img src="images/story-poem-calm.webp" width="768" height="1126" alt="Mi listening under a darkening sky in the orchard" loading="lazy" decoding="async"></figure>
             <div class="poem-inner">
                 <div class="poem-divider-top"></div>
                 <p class="poem-verse">Mi whispers signs the mind can read,<br>before the pain outgrows its seed.<br>It leaves its marks before the ache,<br>so mind may choose the paths to take.</p>
@@ -2864,8 +2877,9 @@ main,footer{position:relative;z-index:2}
 </section>
 
         <!-- ═══ poetry interlude · stones (patterns) ═══ -->
-        <section class="poem-band poem-stones">
-            <div class="poem-overlay"></div>
+        <section class="poem-band poem-stones poem-story">
+            <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-poem-rest.webp);background-position:center 30%"></div>
+            <figure class="poem-scene"><img src="images/story-poem-rest.webp" width="768" height="1126" alt="Mi asleep under a leaf at the foot of a tree, holding a glowing flower" loading="lazy" decoding="async"></figure>
             <div class="poem-inner">
                 <div class="poem-divider-top"></div>
                 <p class="poem-verse">In ordered lines the numbers stand,<br>like stones once scattered, set by hand.<br>What once was wild, we start to know,<br>in garden lines the patterns grow.</p>
@@ -3017,6 +3031,7 @@ main,footer{position:relative;z-index:2}
         <div class="hairline"></div>
         <!-- ═══ morethan ═══ -->
         <section class="morethan">
+    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-rain.webp);background-position:center 30%;opacity:.46"></div>
     <div class="container">
         <div class="mt-head">
             <span class="section-eyebrow">More than predictions · the philosophy</span>
@@ -3079,6 +3094,7 @@ main,footer{position:relative;z-index:2}
         <div class="hairline"></div>
         <!-- ═══ science ═══ -->
         <section class="science">
+    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-fog.webp);background-position:center 35%;opacity:.22"></div>
     <div class="container">
         <div class="sc-head">
             <span class="section-eyebrow">The science — and the honesty</span>
@@ -3121,6 +3137,7 @@ main,footer{position:relative;z-index:2}
 
         <!-- ═══ roadmap ═══ -->
         <section class="roadmap">
+    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-dawn.webp);background-position:center 30%;opacity:.26"></div>
     <div class="container">
         <div class="rm-head">
             <span class="section-eyebrow">The roadmap</span>
@@ -3207,6 +3224,7 @@ main,footer{position:relative;z-index:2}
     </div>
 </section>
 <section class="finalcta">
+    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-sun.webp);background-position:center 40%;opacity:.58"></div>
     <div class="container">
         <div class="fc-inner">
             <h2 class="fc-title">Feel the migraine coming —<br><span class="fc-title-accent">before the pain.</span></h2>
