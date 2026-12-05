@@ -2256,6 +2256,13 @@ body::before{inset:-8%!important}
 .poem-band.poem-story .poem-inner{position:relative;z-index:1;max-width:460px;text-align:left}
 .poem-stones.poem-story{flex-direction:row-reverse}
 @media(max-width:800px){.poem-band.poem-story{padding:56px 20px;gap:26px;flex-direction:column!important}.poem-scene{width:min(300px,78vw)}.poem-band.poem-story .poem-inner{text-align:center}}
+/* section light instead of stretched photos: only colour, following the day in the garden */
+.story-glow{position:absolute;inset:0;z-index:0;pointer-events:none}
+.story-glow-clouds{background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(120,138,170,.16),transparent 70%)}
+.story-glow-rain{background:radial-gradient(ellipse 75% 60% at 50% 0%,rgba(60,110,120,.17),transparent 70%)}
+.story-glow-fog{background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(170,165,190,.11),transparent 70%)}
+.story-glow-dawn{background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(205,160,120,.11),transparent 70%)}
+.story-glow-sun{background:radial-gradient(ellipse 70% 70% at 50% 100%,rgba(222,195,131,.17),transparent 70%)}
 </style>
 </head>
 <body>
@@ -2447,7 +2454,7 @@ body::before{inset:-8%!important}
 
         <!-- ═══ problem ═══ -->
         <section class="problem">
-    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-clouds.webp);background-position:center 20%;opacity:.34"></div>
+    <div class="story-glow story-glow-clouds" aria-hidden="true"></div>
     <div class="container">
         <div class="problem-head">
             <span class="section-eyebrow">The problem</span>
@@ -3030,7 +3037,7 @@ body::before{inset:-8%!important}
         <div class="hairline"></div>
         <!-- ═══ morethan ═══ -->
         <section class="morethan">
-    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-rain.webp);background-position:center 30%;opacity:.46"></div>
+    <div class="story-glow story-glow-rain" aria-hidden="true"></div>
     <div class="container">
         <div class="mt-head">
             <span class="section-eyebrow">More than predictions · the philosophy</span>
@@ -3093,7 +3100,7 @@ body::before{inset:-8%!important}
         <div class="hairline"></div>
         <!-- ═══ science ═══ -->
         <section class="science">
-    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-fog.webp);background-position:center 35%;opacity:.22"></div>
+    <div class="story-glow story-glow-fog" aria-hidden="true"></div>
     <div class="container">
         <div class="sc-head">
             <span class="section-eyebrow">The science — and the honesty</span>
@@ -3136,7 +3143,7 @@ body::before{inset:-8%!important}
 
         <!-- ═══ roadmap ═══ -->
         <section class="roadmap">
-    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-dawn.webp);background-position:center 30%;opacity:.26"></div>
+    <div class="story-glow story-glow-dawn" aria-hidden="true"></div>
     <div class="container">
         <div class="rm-head">
             <span class="section-eyebrow">The roadmap</span>
@@ -3223,7 +3230,7 @@ body::before{inset:-8%!important}
     </div>
 </section>
 <section class="finalcta">
-    <div class="story-bg" aria-hidden="true" style="background-image:url(images/story-sun.webp);background-position:center 40%;opacity:.58"></div>
+    <div class="story-glow story-glow-sun" aria-hidden="true"></div>
     <div class="container">
         <div class="fc-inner">
             <h2 class="fc-title">Feel the migraine coming —<br><span class="fc-title-accent">before the pain.</span></h2>
