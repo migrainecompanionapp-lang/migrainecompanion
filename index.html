@@ -2225,14 +2225,13 @@ main,footer{position:relative;z-index:2}
 @media(min-width:901px){.rm-phases-3{grid-template-columns:repeat(3,1fr)!important}}
 /* hero: text left, garden scene right; the scene, blurred, lights the whole first screen */
 .hero-mi{display:none!important}
+body::before{inset:-8%!important}
 .hero-ambient{position:absolute;inset:0;z-index:0;background:url('images/hero-scene-m.webp') center 40%/cover no-repeat;filter:blur(80px) saturate(1.1);opacity:.3;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,#000 45%,transparent 96%);mask-image:linear-gradient(to bottom,#000 45%,transparent 96%)}
 .hero::after{background:linear-gradient(180deg,rgba(17,21,19,.30) 0%,rgba(17,21,19,.45) 60%,rgba(17,21,19,0) 100%)!important;z-index:1!important}
 .hero-scene{position:relative;z-index:2;margin:0}
 .hero-scene img{display:block;width:100%;height:auto;border-radius:30px;border:1px solid rgba(222,195,131,.28);box-shadow:0 40px 90px -30px rgba(0,0,0,.75),0 0 80px -20px rgba(222,195,131,.18)}
 @media(min-width:980px){
-  .hero{display:grid!important;grid-template-columns:minmax(0,1fr) 400px;column-gap:64px;align-items:center;max-width:1180px;margin:0 auto;padding:118px 32px 84px!important;min-height:auto!important;overflow:visible!important}
-  .hero-ambient{inset:0 -30vw}
-  .hero::after{left:-30vw!important;right:-30vw!important}
+  .hero{display:grid!important;grid-template-columns:minmax(0,1fr) 400px;column-gap:64px;align-items:center;padding:118px max(32px,calc((100% - 1116px)/2)) 84px!important;min-height:auto!important;overflow:hidden!important}
   .hero-content{grid-column:1;grid-row:1;text-align:left}
   .hero-scene{grid-column:2;grid-row:1}
   .hero-content .hero-badges{align-items:flex-start!important}
