@@ -1452,11 +1452,11 @@
 
         /* ── Palette: deep navy-slate canvas + warm cream-gold ── */
         :root{
-            --charcoal:#1B2536; --charcoal-light:#232F45;
-            --malachite:#1E2A3D; --malachite-light:#27334C; --malachite-dark:#18212F;
-            --gold:#DBBB75; --antique-gold:#EACB80;
-            --paper:#F0DEB0; --cream:#FBF3E0;
-            --text:#E7EBF2; --text-light:#AAB5C7; --text-dark:#82909F;
+            --charcoal:#141816; --charcoal-light:#1C2220;
+            --malachite:#18201C; --malachite-light:#222C26; --malachite-dark:#111614;
+            --gold:#CDAE6C; --antique-gold:#DEC383;
+            --paper:#EDE3CB; --cream:#F6F0E2;
+            --text:#E3E0D6; --text-light:#AEB2A8; --text-dark:#858B84;
             --lavender:#9C8BC2; --lavender-light:#C4B2E4; --green-mi:#82BB90;
         }
 
@@ -1464,7 +1464,7 @@
         html{font-size:16.5px}
 
         /* ── Navy gradient canvas + warm amber ambient (animated) ── */
-        body{background:radial-gradient(circle at 50% 12%,#31405C 0%,#212E43 46%,#161E2C 100%)!important;background-attachment:fixed!important;color:var(--text)!important;line-height:1.65}
+        body{background:radial-gradient(circle at 50% 10%,#24322A 0%,#191F1C 46%,#111413 100%)!important;background-attachment:fixed!important;color:var(--text)!important;line-height:1.65}
         body::before{background:
             radial-gradient(ellipse 1050px 720px at 50% 2%,rgba(234,203,128,0.09) 0%,transparent 58%),
             radial-gradient(ellipse 900px 640px at 50% 62%,transparent 40%,rgba(0,0,0,0.42) 100%)!important;
@@ -1498,7 +1498,7 @@
         @keyframes shine{to{background-position:220% center}}
         .hero::after{background:
             radial-gradient(ellipse 640px 480px at 50% 46%,rgba(234,203,128,0.16) 0%,transparent 60%),
-            linear-gradient(to bottom,rgba(22,28,42,.30) 0%,rgba(22,28,42,.58) 42%,var(--malachite) 74%,var(--charcoal) 100%)!important}
+            linear-gradient(to bottom,rgba(17,21,19,.30) 0%,rgba(17,21,19,.58) 42%,var(--malachite) 74%,var(--charcoal) 100%)!important}
         .hero-tagline{font-size:2rem!important;color:var(--cream)!important}
         .hero .description{font-size:1.14rem!important;color:var(--text)!important;line-height:1.78!important}
 
@@ -1638,9 +1638,9 @@
             background:linear-gradient(135deg,var(--antique-gold),var(--gold))!important;
             border-color:transparent!important;box-shadow:0 12px 30px -8px rgba(234,203,128,.4)!important;
             backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
-        .download-buttons .download-btn:first-child svg{fill:#182130!important}
-        .download-buttons .download-btn:first-child .btn-text small{color:rgba(24,33,48,.72)!important}
-        .download-buttons .download-btn:first-child .btn-text strong{color:#182130!important}
+        .download-buttons .download-btn:first-child svg{fill:#141A17!important}
+        .download-buttons .download-btn:first-child .btn-text small{color:rgba(18,24,21,.72)!important}
+        .download-buttons .download-btn:first-child .btn-text strong{color:#141A17!important}
         .download-buttons .download-btn:first-child:hover{transform:translateY(-3px);box-shadow:0 18px 40px -8px rgba(234,203,128,.5)!important}
 
         /* ── Scroll-spy active nav ── */
@@ -1810,7 +1810,7 @@
                 linear-gradient(135deg,rgba(156,139,194,.5),rgba(234,203,128,.3),rgba(255,255,255,.05)) border-box!important}
         .story-card{border:1px solid transparent!important;
             background:
-                linear-gradient(rgba(22,28,42,.72),rgba(22,28,42,.72)) padding-box,
+                linear-gradient(rgba(17,21,19,.72),rgba(17,21,19,.72)) padding-box,
                 linear-gradient(130deg,rgba(234,203,128,.42),rgba(156,139,194,.22),rgba(255,255,255,.05)) border-box!important}
 
         /* Standard cards: crisper top-lit hairline */
@@ -1867,7 +1867,7 @@
             width:26px!important;height:26px!important;fill:none!important;
             stroke:var(--antique-gold)!important;stroke-width:1.6!important;
             stroke-linecap:round!important;stroke-linejoin:round!important;vector-effect:non-scaling-stroke}
-        .notification-icon svg{stroke:#182130!important}
+        .notification-icon svg{stroke:#141A17!important}
 
         /* ── Unify ALL section icons to one refined gold (kill parrot colors) ── */
         .path-icon,.sstep-icon,.hiw-icon,.wyn-icon,.tsig-icon,.ax-card-icon,.ax-push-icon,
@@ -1893,7 +1893,7 @@
         .path-icon,.sstep-icon,.hiw-icon,.wyn-icon,.tsig-icon,.ax-card-icon,
         .ml-benefit-icon,.mt-feat-icon,.mt-narrative-icon,.sc-honesty-icon{
             position:relative;z-index:3;
-            background:radial-gradient(circle at 50% 32%,rgba(234,203,128,.24),transparent 62%),#1E2A3D!important;
+            background:radial-gradient(circle at 50% 32%,rgba(234,203,128,.24),transparent 62%),#18201C!important;
             border:.5px solid var(--bd-gold)!important;
             box-shadow:
                 inset 0 2px 3px rgba(255,255,255,.30),
@@ -1927,7 +1927,7 @@
         .conf-learning,.conf-calibrating{
             color:var(--antique-gold)!important;background:rgba(234,203,128,.09);border:.5px solid rgba(234,203,128,.30)}
         .conf-reliable{
-            color:#182130!important;background:linear-gradient(135deg,var(--antique-gold),var(--gold));
+            color:#141A17!important;background:linear-gradient(135deg,var(--antique-gold),var(--gold));
             border:.5px solid transparent;box-shadow:0 2px 10px rgba(234,203,128,.25)}
 
         /* ── Hero: clean graphite-grey canvas + white DNA + scattered gene names ── */
@@ -1972,7 +1972,7 @@
         .hdna-genes span{cursor:pointer;transition:color .3s,text-shadow .3s,transform .3s;pointer-events:auto;position:relative}
         .hdna-genes span::after{content:"click to learn";position:absolute;top:50%;left:calc(100% + 10px);transform:translateY(-50%) translateX(-4px);
             font-size:.56rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(234,203,128,.9);white-space:nowrap;
-            padding:3px 8px;border-radius:20px;background:rgba(28,32,46,.9);border:1px solid rgba(234,203,128,.28);
+            padding:3px 8px;border-radius:20px;background:rgba(22,27,24,.9);border:1px solid rgba(234,203,128,.28);
             -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
         .hdna-right .hdna-genes span::after{left:auto;right:calc(100% + 10px);transform:translateY(-50%) translateX(4px)}
         .hdna-genes span:hover::after{opacity:1;transform:translateY(-50%) translateX(0)}
@@ -1981,7 +1981,7 @@
         .hdna-right .hdna-genes span:hover{transform:translateX(-2px)}
         .hdna-genes span.gene-active{color:#EACB80;text-shadow:0 0 16px rgba(234,203,128,.75)}
         .gene-pop{position:fixed;z-index:400;max-width:290px;padding:16px 18px 17px;border-radius:16px;
-            background:linear-gradient(158deg,rgba(44,49,66,.98),rgba(28,32,46,.98));
+            background:linear-gradient(158deg,rgba(34,41,37,.98),rgba(22,27,24,.98));
             border:1px solid rgba(234,203,128,.32);
             box-shadow:0 20px 54px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.03),inset 0 1px 0 rgba(255,255,255,.09);
             -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
@@ -2201,6 +2201,29 @@
 .inside-strip img{flex:0 0 auto;width:236px;height:auto;aspect-ratio:645/1398;border-radius:26px;scroll-snap-align:center;border:1px solid rgba(213,176,105,.22);box-shadow:0 18px 44px -14px rgba(0,0,0,.6)}
 @media(max-width:700px){.inside{padding:48px 0 56px}.inside h2{font-size:1.7rem}.inside-strip img{width:200px;border-radius:22px}.inside-strip{gap:14px;padding-left:20px;padding-right:20px}}
 </style>
+<style>
+/* ════════ GARDEN LAYER · Dec 2026 · site follows the app (near-black, garden green, cream, antique gold) ════════ */
+.hero-constellations,.hero-deco{display:none!important}
+.hero-tagline{font-size:1.32rem!important;line-height:1.55!important;max-width:560px!important;color:var(--text)!important;font-family:'Inter',sans-serif!important;font-style:normal!important;font-weight:400!important}
+@media(max-width:700px){.hero-tagline{font-size:1.08rem!important}}
+/* headings: cream, the gold stays for the italic second line */
+h2,.section-title,.rm-title{color:var(--cream)!important;text-shadow:none!important}
+/* fireflies: fewer, dimmer, behind the text */
+.fireflies{z-index:0!important;opacity:.45}
+main,footer{position:relative;z-index:2}
+/* quiet glass instead of solid green banners */
+.problem-quote{background:none!important;border:none!important;box-shadow:none!important}
+.problem-quote span{background:rgba(106,170,122,.08)!important;border:.5px solid rgba(106,170,122,.35)!important;box-shadow:none!important;color:var(--cream)!important}
+@media(max-width:700px){.hero-tagline{padding:0 22px!important}.section-eyebrow{letter-spacing:.16em!important;font-size:.72rem!important}}
+.rm-milestone{background:rgba(106,170,122,.08)!important;border:.5px solid rgba(106,170,122,.35)!important;box-shadow:none!important}
+.rm-milestone .rm-milestone-icon{color:var(--green-mi)!important}
+.rm-milestone .rm-milestone-title{color:var(--cream)!important}
+.rm-milestone .rm-milestone-sub{color:var(--text-light)!important}
+.sc-honesty-text+.sc-honesty-text{margin-top:10px}
+.sc-honesty-title{font-size:1.15rem!important}
+.sc-honesty-text{font-size:.95rem!important}
+@media(min-width:901px){.rm-phases-3{grid-template-columns:repeat(3,1fr)!important}}
+</style>
 </head>
 <body>
     <div id="reading-progress"></div>
@@ -2347,7 +2370,7 @@
             <span class="hero-badge-primary"><span class="badge-pulse"></span> Gentle heads-ups <span class="hero-badge-beta">New</span></span>
         </div>
         <h1 class="hero-headline">Feel the migraine coming —<br><span class="headline-gold">before the pain.</span></h1>
-        <p class="hero-tagline">Every evening Mi compares your daytime heart rhythm with your own normal. When today looks like the days before past migraines, you get a gentle heads-up.</p>
+        <p class="hero-tagline">A migraine companion that learns your own normal — and gently tells you when today looks like the days before a migraine.</p>
         <div class="download-buttons">
             <a href="https://apps.apple.com/app/migraine-companion/id6757784441" class="download-btn" target="_blank">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -2358,7 +2381,7 @@
                 <div class="btn-text"><small>Get it on</small><strong>Google Play</strong></div>
             </a>
         </div>
-        <p class="hero-disclaimer"><span class="hw-req">Apple Watch for Mi Watch heads-ups</span><br>Everything else works on iPhone alone · Android coming 2026</p>
+        <p class="hero-disclaimer"><span class="hw-req">Apple Watch for Mi Watch heads-ups</span><br>Everything else works on iPhone alone · Mi Watch for Android comes later</p>
     </div>
     <div class="scroll-indicator"><div class="mouse"></div><span>Scroll</span></div>
 </section>
@@ -2711,7 +2734,7 @@
         <div class="hiw-head">
             <span class="section-eyebrow">How it works</span>
             <h2 class="hiw-title">Mi learns you — then warns you.</h2>
-            <p class="hiw-lead">The more you use it, the sharper it gets. Here's the whole idea in four steps.</p>
+            <p class="hiw-lead">Mi needs your days and your logged migraines to learn. Here's the whole idea in four steps.</p>
         </div>
 
         <div class="hiw-flow">
@@ -2723,7 +2746,7 @@
                     </div>
                     <div class="hiw-num">Step 1</div>
                     <div class="hiw-step-title">Your watch reads you</div>
-                    <div class="hiw-step-desc">Apple Watch records how your heart rhythm varies during the day — just wear it as usual.</div>
+                    <div class="hiw-step-desc">Apple Watch records how your heart rhythm varies during the day — wear it day and night.</div>
                 </div>
 
                 <div class="hiw-step">
@@ -2741,7 +2764,7 @@
                     </div>
                     <div class="hiw-num">Step 3</div>
                     <div class="hiw-step-title">Mi learns your pattern</div>
-                    <div class="hiw-step-desc">Every evening it compares today with the days <em>before</em> your past migraines — so log each one.</div>
+                    <div class="hiw-step-desc">Every evening it compares today with the days <em>before</em> your past migraines — so log each one the moment it starts.</div>
                 </div>
 
                 <div class="hiw-step">
@@ -2805,7 +2828,7 @@
 
         <div class="wyn-note">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-            <span>The <em>Watch</em> is only needed for Mi Watch heads-ups. Everything else works on <em>iPhone alone</em> — Android coming 2026.</span>
+            <span>The <em>Watch</em> is only needed for Mi Watch heads-ups. Everything else works on <em>iPhone alone</em> . Mi Watch for Android comes later.</span>
         </div>
     </div>
 </section>
@@ -2829,7 +2852,7 @@
             <div class="ml-copy">
                 <span class="section-eyebrow section-eyebrow-left">Mi Lab · your triggers</span>
                 <h2 class="ml-title">Most advice says <span class="ml-title-strike">quit</span>.<br><span class="ml-title-accent">Mi shows you how to keep going.</span></h2>
-                <p class="ml-lead">A few quick quizzes read how your body actually reacts — to coffee, alcohol, certain foods, missed meals, light and sound. Not generic rules. Your body's real thresholds.</p>
+                <p class="ml-lead">A few quick quizzes read how your body actually reacts — to coffee, alcohol, certain foods, missed meals, light and sound. Not generic rules. Your own patterns.</p>
                 <p class="ml-freedom">Not “stop drinking coffee” — but <em>your last cup by early afternoon.</em> Not “give up wine” — but <em>dry whites over reds.</em> You don't lose what you love. You learn how <em>your</em> body handles it.</p>
             </div>
 
@@ -2897,7 +2920,7 @@
             </div>
         </div>
 
-        <p class="ml-honest">Mi's quizzes read your body's reactions, not your DNA — a different, practical path to the same answer: what to enjoy, and what to watch.</p>
+        <p class="ml-honest">Mi's quizzes read your body's reactions, not your DNA — a different, practical question: what to enjoy, and what to watch.</p>
 
     </div>
 </section>
@@ -2957,7 +2980,7 @@
             <p class="twosig-payoff-desc">Not generic advice from the internet. A specific action for <em>your</em> body, at <em>your</em> moment. That's the difference between an alarm — and a companion who knows you.</p>
         </div>
 
-        <p class="twosig-claim">To our knowledge, MIgraine Companion is the first consumer app to combine Apple Watch heads-ups with personal trigger profiles — not a black box, but explainable and yours.</p>
+        <p class="twosig-claim">MIgraine Companion combines Apple Watch heads-ups with personal trigger profiles — not a black box, but explainable and yours.</p>
     </div>
 </section>
 
@@ -3056,8 +3079,11 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M12 8v4M12 15.5v.5"/></svg>
             </div>
             <div class="sc-honesty-body">
-                <h3 class="sc-honesty-title">What we won't pretend</h3>
-                <p class="sc-honesty-text">Mi can be wrong — it misses some attacks and flags some quiet days. Its accuracy is still being validated, and it learns from every migraine you log. We'd rather tell you that plainly than sell certainty we haven't earned. The prodrome science is settled; that <em>your</em> personal engine is accurate enough is what we're proving now.</p>
+                <h3 class="sc-honesty-title">Mi Watch is an experiment. That's why it's free.</h3>
+                <p class="sc-honesty-text">For months Mi Watch has been tested on one person — the founder — and for him it works. Whether it works as well for other people, we don't know yet. A wider group is using it now, and we'll know more in spring 2027.</p>
+                <p class="sc-honesty-text">Until then Mi Watch stays free. We won't charge for a forecast we haven't earned.</p>
+                <p class="sc-honesty-text">Whatever the result, one part works for anyone who wears the watch: Mi learns <em>your</em> normal and shows how far today is from it. If the forecast doesn't hold up for most people, that is what Mi Watch will remain — an honest mirror of your body, with no promise about tomorrow.</p>
+                <p class="sc-honesty-text">Mi can be wrong. It misses some attacks and flags some quiet days.</p>
             </div>
         </div>
     </div>
@@ -3069,62 +3095,53 @@
         <div class="rm-head">
             <span class="section-eyebrow">The roadmap</span>
             <h2 class="rm-title">Where Mi is — and where it's going.</h2>
-            <p class="rm-lead">We're early, and honest about it. So far Mi Watch is tested on the founder's own migraines — here's the real path from today to a forecast proven on many people.</p>
+            <p class="rm-lead">We're early, and honest about it. So far Mi Watch is proven on the founder's own migraines only — here's the path from today.</p>
         </div>
 
         <div class="rm-milestone">
             <svg class="rm-milestone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
             <div class="rm-milestone-text">
                 <div class="rm-milestone-title">July 11, 2026 · Mi's engine fired its first real prediction — and it was right.</div>
-                <div class="rm-milestone-sub">A live prodrome warning, from real biometrics. Proof the engine works.</div>
+                <div class="rm-milestone-sub">A live heads-up, from real biometrics. A first sign the idea can work.</div>
             </div>
         </div>
 
         <div class="rm-flow">
             <div class="rm-line"></div>
-            <div class="rm-phases">
+            <div class="rm-phases rm-phases-3">
 
                 <div class="rm-phase rm-phase-active">
                     <div class="rm-dot-wrap"><span class="rm-dot rm-dot-active"></span></div>
                     <div class="rm-card rm-card-active">
                         <span class="rm-now-badge">Now</span>
-                        <div class="rm-when rm-when-gold">Through Oct - Nov 2026</div>
-                        <div class="rm-phase-title">New engine, live</div>
-                        <div class="rm-phase-desc">The new evening check is live. We're tuning it on fresh data — and studying night signals for wake-up migraines.</div>
+                        <div class="rm-when rm-when-gold">Dec 2026 – Mar 2027</div>
+                        <div class="rm-phase-title">A wider group</div>
+                        <div class="rm-phase-desc">More people are using Mi Watch. We're collecting their days and the migraines they log — the engine can only be judged on those.</div>
                     </div>
                 </div>
 
                 <div class="rm-phase">
                     <div class="rm-dot-wrap"><span class="rm-dot"></span></div>
                     <div class="rm-card">
-                        <div class="rm-when">Dec 2026 – Mar 2027</div>
-                        <div class="rm-phase-title">Test on a cohort</div>
-                        <div class="rm-phase-desc">Bring in a wider group of people with migraine and check how accurately Mi predicts for them.</div>
-                    </div>
-                </div>
-
-                <div class="rm-phase">
-                    <div class="rm-dot-wrap"><span class="rm-dot"></span></div>
-                    <div class="rm-card">
-                        <div class="rm-when">Mar – Jun 2027</div>
-                        <div class="rm-phase-title">Refine on real results</div>
-                        <div class="rm-phase-desc">Tune the engine using what the cohort's data shows — sharpening accuracy where it matters.</div>
+                        <div class="rm-when">Spring 2027</div>
+                        <div class="rm-phase-title">An honest look</div>
+                        <div class="rm-phase-desc">We read the data and see whether the forecast works for people other than the founder.</div>
                     </div>
                 </div>
 
                 <div class="rm-phase">
                     <div class="rm-dot-wrap"><span class="rm-dot rm-dot-green"></span></div>
                     <div class="rm-card rm-card-green">
-                        <div class="rm-when rm-when-green">Jun 2027</div>
-                        <div class="rm-phase-title">Ready for everyone</div>
-                        <div class="rm-phase-desc">When the accuracy holds up on many people, Mi becomes a full forecast.</div>
+                        <div class="rm-when rm-when-green">After that</div>
+                        <div class="rm-phase-title">One of two paths</div>
+                        <div class="rm-phase-desc">If it holds up on many people, it becomes a full forecast. If not, Mi Watch stays as a mirror of your own normal.</div>
                     </div>
                 </div>
 
             </div>
         </div>
 
-        <p class="rm-disclaimer">Dates are targets, not promises. We'll call the forecast proven only when its accuracy holds up on real people — not before.</p>
+        <p class="rm-disclaimer">Dates are targets, not promises. We'll call the forecast proven only when it holds up on real people — not before.</p>
     </div>
 </section>
 
@@ -3174,7 +3191,7 @@
                     <div class="fc-btn-text"><small>Get it on</small><strong>Google Play</strong></div>
                 </a>
             </div>
-            <p class="fc-note"><span class="fc-note-hw">Apple Watch for Mi Watch heads-ups</span> · Everything else works on iPhone alone · Android coming 2026</p>
+            <p class="fc-note"><span class="fc-note-hw">Apple Watch for Mi Watch heads-ups</span> · Everything else works on iPhone alone · Mi Watch for Android comes later</p>
         </div>
     </div>
 </section>
